@@ -2,7 +2,20 @@
   "name": "@atomicflow/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "prisma:migrate:auth": "nx run database:migrate-auth",
+    "prisma:generate:auth": "nx run database:generate-auth",
+    "prisma:seed:auth": "nx run database:seed-auth",
+    "prisma:migrate:attendance": "nx run database:migrate-attendance",
+    "prisma:generate:attendance": "nx run database:generate-attendance",
+    "prisma:seed:attendance": "nx run database:seed-attendance",
+    "prisma:migrate:expense": "nx run database:migrate-expense",
+    "prisma:generate:expense": "nx run database:generate-expense",
+    "prisma:seed:expense": "nx run database:seed-expense",
+    "prisma:migrate:all": "nx run database:migrate-all",
+    "prisma:generate:all": "nx run database:generate-all",
+    "prisma:seed:all": "nx run database:seed-all"
+  },
   "private": true,
   "devDependencies": {
     "@eslint/js": "^9.8.0",
