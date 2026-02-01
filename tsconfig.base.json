@@ -16,8 +16,17 @@
     "baseUrl": ".",
     "paths": {
       "@atomicflow/common": ["libs/common/src/index.ts"],
-      "@atomicflow/database": ["libs/database/src/index.ts"]
+      "@atomicflow/database": ["libs/database/src/index.ts"],
+      "@atomicflow/database/auth": [
+        "libs/database/src/auth/generated/prisma/index.d.ts"
+      ],
+      "@atomicflow/database/expense": [
+        "libs/database/src/expense/generated/prisma/index.d.ts"
+      ],
+      "@atomicflow/database/attendance": [
+        "libs/database/src/attendance/generated/prisma/index.d.ts"
+      ]
     }
   },
-  "exclude": ["node_modules", "tmp"]
+  "exclude": ["node_modules", "tmp", "generated/prisma"]
 }
