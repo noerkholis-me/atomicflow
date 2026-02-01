@@ -1,0 +1,47 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../src/attendance/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Shift {
+  id        String          @id @default(uuid())
+  name      String
+  startTime String
+  endTime   String
+  logs      AttendanceLog[]
+
+  @@map("shifts")
+}
+
+model Location {
+  id          String @id @default(uuid())
+  name        String
+  latitude    Float
+  longitude   Float
+  radiusMeter Int    @default(100)
+
+  @@map("locations")
+}
+
+model AttendanceLog {
+  id       String    @id @default(uuid())
+  userId   String
+  shiftId  String
+  checkIn  DateTime
+  checkOut DateTime?
+  status   String
+  shift    Shift     @relation(fields: [shiftId], references: [id])
+
+  @@index([userId])
+  @@map("attendance_logs")
+}
