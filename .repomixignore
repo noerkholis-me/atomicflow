@@ -1,0 +1,28 @@
+# Nx Internal & Build
+.nx/
+dist/
+tmp/
+out-of-date-deps.json
+.nx-cloud/
+
+# Dependencies & Lock Files (Sangat besar, wajib ignore)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env*
+*.pem
+*.key
+
+# Test Coverage & Logs
+coverage/
+*.log
+npm-debug.log*

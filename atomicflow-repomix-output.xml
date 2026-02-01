@@ -1,0 +1,4202 @@
+<repomix><file_summary>This file is a merged representation of a subset of the codebase, containing specifically included files and files not matching ignore patterns, combined into a single document by Repomix.
+The content has been processed where comments have been removed, empty lines have been removed, content has been formatted for parsing in xml style.<purpose>This file contains a packed representation of a subset of the repository&apos;s contents that is considered the most important context.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.</purpose><file_format>The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Repository files, each consisting of:
+  - File path as an attribute
+  - Full contents of the file</file_format><usage_guidelines>- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.</usage_guidelines><notes>- Some files may have been excluded based on .gitignore rules and Repomix&apos;s configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Only files matching these patterns are included: apps/**/*, libs/**/*, tools/**/*, package.json, nx.json, tsconfig.base.json
+- Files matching these patterns are excluded: **/node_modules/**, **/.nx/**, **/dist/**, **/.cache/**, **/coverage/**, **/tmp/**, **/.vercel/**, **/.next/**, **/*.log, **/package-lock.json, **/pnpm-lock.yaml, **/yarn.lock, nx-cloud.conf, **/.env*, **/generated/prisma/**
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Code comments have been removed from supported file types
+- Empty lines have been removed from all files
+- Content has been formatted for parsing in xml style
+- Files are sorted by Git change count (files with more changes are at the bottom)</notes></file_summary><directory_structure>apps/
+apps/api-gateway/
+apps/api-gateway-e2e/
+apps/api-gateway-e2e/src/
+apps/api-gateway-e2e/src/api-gateway/
+apps/api-gateway-e2e/src/support/
+apps/api-gateway/src/
+apps/api-gateway/src/app/
+apps/api-gateway/src/assets/
+apps/attendance-service/
+apps/attendance-service-e2e/
+apps/attendance-service-e2e/src/
+apps/attendance-service-e2e/src/attendance-service/
+apps/attendance-service-e2e/src/support/
+apps/attendance-service/prisma/
+apps/attendance-service/prisma/migrations/
+apps/attendance-service/prisma/migrations/20260131113741_init_attendance_db/
+apps/attendance-service/src/
+apps/attendance-service/src/app/
+apps/attendance-service/src/assets/
+apps/auth-service/
+apps/auth-service-e2e/
+apps/auth-service-e2e/src/
+apps/auth-service-e2e/src/auth-service/
+apps/auth-service-e2e/src/support/
+apps/auth-service/prisma/
+apps/auth-service/prisma/migrations/
+apps/auth-service/prisma/migrations/20260131113522_init_auth_db/
+apps/auth-service/src/
+apps/auth-service/src/app/
+apps/auth-service/src/app/auth/
+apps/auth-service/src/assets/
+apps/expense-service/
+apps/expense-service-e2e/
+apps/expense-service-e2e/src/
+apps/expense-service-e2e/src/expense-service/
+apps/expense-service-e2e/src/support/
+apps/expense-service/prisma/
+apps/expense-service/prisma/migrations/
+apps/expense-service/prisma/migrations/20260131113814_init_expense_db/
+apps/expense-service/src/
+apps/expense-service/src/app/
+apps/expense-service/src/assets/
+apps/frontend/
+apps/frontend-e2e/
+apps/frontend-e2e/src/
+apps/frontend-e2e/src/e2e/
+apps/frontend-e2e/src/fixtures/
+apps/frontend-e2e/src/support/
+apps/frontend/public/
+apps/frontend/src/
+apps/frontend/src/app/
+apps/frontend/src/assets/
+apps/notification-service/
+apps/notification-service-e2e/
+apps/notification-service-e2e/src/
+apps/notification-service-e2e/src/notification-service/
+apps/notification-service-e2e/src/support/
+apps/notification-service/src/
+apps/notification-service/src/app/
+apps/notification-service/src/assets/
+docker/
+docker/postgres/
+libs/
+libs/common/
+libs/common/src/
+libs/common/src/dto/
+libs/common/src/dto/attendance/
+libs/common/src/dto/auth/
+libs/common/src/lib/
+libs/common/src/schemas/
+libs/common/src/schemas/attendance/
+libs/common/src/schemas/auth/
+libs/common/src/schemas/expense/
+libs/database/
+libs/database/prisma/
+libs/database/prisma/attendance/
+libs/database/prisma/attendance/migrations/
+libs/database/prisma/attendance/migrations/20260131170138_init_attendance_db/
+libs/database/prisma/auth/
+libs/database/prisma/auth/migrations/
+libs/database/prisma/auth/migrations/20260131170108_init_auth_db/
+libs/database/prisma/expense/
+libs/database/prisma/expense/migrations/
+libs/database/prisma/expense/migrations/20260131170125_init_expense_db/
+libs/database/src/
+libs/database/src/attendance/
+libs/database/src/attendance/generated/
+libs/database/src/auth/
+libs/database/src/auth/generated/
+libs/database/src/expense/
+libs/database/src/expense/generated/
+libs/database/src/lib/
+apps/api-gateway-e2e/eslint.config.mjs
+apps/api-gateway-e2e/jest.config.cts
+apps/api-gateway-e2e/project.json
+apps/api-gateway-e2e/src/api-gateway/api-gateway.spec.ts
+apps/api-gateway-e2e/src/support/global-setup.ts
+apps/api-gateway-e2e/src/support/global-teardown.ts
+apps/api-gateway-e2e/src/support/test-setup.ts
+apps/api-gateway-e2e/tsconfig.json
+apps/api-gateway-e2e/tsconfig.spec.json
+apps/api-gateway/eslint.config.mjs
+apps/api-gateway/jest.config.cts
+apps/api-gateway/project.json
+apps/api-gateway/src/app/app.controller.spec.ts
+apps/api-gateway/src/app/app.controller.ts
+apps/api-gateway/src/app/app.module.ts
+apps/api-gateway/src/app/app.service.spec.ts
+apps/api-gateway/src/app/app.service.ts
+apps/api-gateway/src/assets/.gitkeep
+apps/api-gateway/src/main.ts
+apps/api-gateway/tsconfig.app.json
+apps/api-gateway/tsconfig.json
+apps/api-gateway/tsconfig.spec.json
+apps/api-gateway/webpack.config.js
+apps/attendance-service-e2e/eslint.config.mjs
+apps/attendance-service-e2e/jest.config.cts
+apps/attendance-service-e2e/project.json
+apps/attendance-service-e2e/src/attendance-service/attendance-service.spec.ts
+apps/attendance-service-e2e/src/support/global-setup.ts
+apps/attendance-service-e2e/src/support/global-teardown.ts
+apps/attendance-service-e2e/src/support/test-setup.ts
+apps/attendance-service-e2e/tsconfig.json
+apps/attendance-service-e2e/tsconfig.spec.json
+apps/attendance-service/eslint.config.mjs
+apps/attendance-service/jest.config.cts
+apps/attendance-service/project.json
+apps/attendance-service/src/app/app.controller.spec.ts
+apps/attendance-service/src/app/app.controller.ts
+apps/attendance-service/src/app/app.module.ts
+apps/attendance-service/src/app/app.service.spec.ts
+apps/attendance-service/src/app/app.service.ts
+apps/attendance-service/src/assets/.gitkeep
+apps/attendance-service/src/main.ts
+apps/attendance-service/tsconfig.app.json
+apps/attendance-service/tsconfig.json
+apps/attendance-service/tsconfig.spec.json
+apps/attendance-service/webpack.config.js
+apps/auth-service-e2e/eslint.config.mjs
+apps/auth-service-e2e/jest.config.cts
+apps/auth-service-e2e/project.json
+apps/auth-service-e2e/src/auth-service/auth-service.spec.ts
+apps/auth-service-e2e/src/support/global-setup.ts
+apps/auth-service-e2e/src/support/global-teardown.ts
+apps/auth-service-e2e/src/support/test-setup.ts
+apps/auth-service-e2e/tsconfig.json
+apps/auth-service-e2e/tsconfig.spec.json
+apps/auth-service/eslint.config.mjs
+apps/auth-service/jest.config.cts
+apps/auth-service/project.json
+apps/auth-service/src/app/app.controller.spec.ts
+apps/auth-service/src/app/app.module.ts
+apps/auth-service/src/app/auth/auth.controller.spec.ts
+apps/auth-service/src/app/auth/auth.controller.ts
+apps/auth-service/src/app/auth/auth.module.ts
+apps/auth-service/src/app/auth/auth.service.spec.ts
+apps/auth-service/src/app/auth/auth.service.ts
+apps/auth-service/src/assets/.gitkeep
+apps/auth-service/src/main.ts
+apps/auth-service/tsconfig.app.json
+apps/auth-service/tsconfig.json
+apps/auth-service/tsconfig.spec.json
+apps/auth-service/webpack.config.js
+apps/expense-service-e2e/eslint.config.mjs
+apps/expense-service-e2e/jest.config.cts
+apps/expense-service-e2e/project.json
+apps/expense-service-e2e/src/expense-service/expense-service.spec.ts
+apps/expense-service-e2e/src/support/global-setup.ts
+apps/expense-service-e2e/src/support/global-teardown.ts
+apps/expense-service-e2e/src/support/test-setup.ts
+apps/expense-service-e2e/tsconfig.json
+apps/expense-service-e2e/tsconfig.spec.json
+apps/expense-service/eslint.config.mjs
+apps/expense-service/jest.config.cts
+apps/expense-service/project.json
+apps/expense-service/src/app/app.controller.spec.ts
+apps/expense-service/src/app/app.controller.ts
+apps/expense-service/src/app/app.module.ts
+apps/expense-service/src/app/app.service.spec.ts
+apps/expense-service/src/app/app.service.ts
+apps/expense-service/src/assets/.gitkeep
+apps/expense-service/src/main.ts
+apps/expense-service/tsconfig.app.json
+apps/expense-service/tsconfig.json
+apps/expense-service/tsconfig.spec.json
+apps/expense-service/webpack.config.js
+apps/frontend-e2e/cypress.config.ts
+apps/frontend-e2e/eslint.config.mjs
+apps/frontend-e2e/project.json
+apps/frontend-e2e/src/e2e/app.cy.ts
+apps/frontend-e2e/src/fixtures/example.json
+apps/frontend-e2e/src/support/app.po.ts
+apps/frontend-e2e/src/support/commands.ts
+apps/frontend-e2e/src/support/e2e.ts
+apps/frontend-e2e/tsconfig.json
+apps/frontend/eslint.config.mjs
+apps/frontend/index.html
+apps/frontend/project.json
+apps/frontend/public/favicon.ico
+apps/frontend/src/app/app.module.css
+apps/frontend/src/app/app.spec.tsx
+apps/frontend/src/app/app.tsx
+apps/frontend/src/app/nx-welcome.tsx
+apps/frontend/src/assets/.gitkeep
+apps/frontend/src/main.tsx
+apps/frontend/src/styles.css
+apps/frontend/tsconfig.app.json
+apps/frontend/tsconfig.json
+apps/frontend/tsconfig.spec.json
+apps/frontend/vite.config.mts
+apps/notification-service-e2e/eslint.config.mjs
+apps/notification-service-e2e/jest.config.cts
+apps/notification-service-e2e/project.json
+apps/notification-service-e2e/src/notification-service/notification-service.spec.ts
+apps/notification-service-e2e/src/support/global-setup.ts
+apps/notification-service-e2e/src/support/global-teardown.ts
+apps/notification-service-e2e/src/support/test-setup.ts
+apps/notification-service-e2e/tsconfig.json
+apps/notification-service-e2e/tsconfig.spec.json
+apps/notification-service/eslint.config.mjs
+apps/notification-service/jest.config.cts
+apps/notification-service/project.json
+apps/notification-service/src/app/app.controller.spec.ts
+apps/notification-service/src/app/app.controller.ts
+apps/notification-service/src/app/app.module.ts
+apps/notification-service/src/app/app.service.spec.ts
+apps/notification-service/src/app/app.service.ts
+apps/notification-service/src/assets/.gitkeep
+apps/notification-service/src/main.ts
+apps/notification-service/tsconfig.app.json
+apps/notification-service/tsconfig.json
+apps/notification-service/tsconfig.spec.json
+apps/notification-service/webpack.config.js
+libs/common/.swcrc
+libs/common/eslint.config.mjs
+libs/common/jest.config.cts
+libs/common/package.json
+libs/common/project.json
+libs/common/README.md
+libs/common/src/dto/auth/index.ts
+libs/common/src/dto/auth/login.dto.ts
+libs/common/src/dto/auth/register.dto.ts
+libs/common/src/dto/expense
+libs/common/src/index.ts
+libs/common/src/lib/common.spec.ts
+libs/common/src/lib/common.ts
+libs/common/src/schemas/auth/index.ts
+libs/common/src/schemas/auth/login.schema.ts
+libs/common/src/schemas/auth/register.schema.ts
+libs/common/tsconfig.json
+libs/common/tsconfig.lib.json
+libs/common/tsconfig.spec.json
+libs/database/.swcrc
+libs/database/eslint.config.mjs
+libs/database/jest.config.cts
+libs/database/package.json
+libs/database/prisma/attendance/migrations/20260131170138_init_attendance_db/migration.sql
+libs/database/prisma/attendance/migrations/migration_lock.toml
+libs/database/prisma/attendance/prisma.config.ts
+libs/database/prisma/attendance/schema.prisma
+libs/database/prisma/auth/migrations/20260131170108_init_auth_db/migration.sql
+libs/database/prisma/auth/migrations/migration_lock.toml
+libs/database/prisma/auth/prisma.config.ts
+libs/database/prisma/auth/schema.prisma
+libs/database/prisma/expense/migrations/20260131170125_init_expense_db/migration.sql
+libs/database/prisma/expense/migrations/migration_lock.toml
+libs/database/prisma/expense/prisma.config.ts
+libs/database/prisma/expense/schema.prisma
+libs/database/project.json
+libs/database/README.md
+libs/database/src/attendance/attendance-prisma.module.ts
+libs/database/src/attendance/attendance-prisma.service.ts
+libs/database/src/auth/auth-prisma.module.ts
+libs/database/src/auth/auth-prisma.service.ts
+libs/database/src/expense/expense-prisma.module.ts
+libs/database/src/expense/expense-prisma.service.ts
+libs/database/src/index.ts
+libs/database/src/lib/database.spec.ts
+libs/database/src/lib/database.ts
+libs/database/tsconfig.json
+libs/database/tsconfig.lib.json
+libs/database/tsconfig.spec.json
+nx.json
+package.json
+tsconfig.base.json</directory_structure><files>This section contains the contents of the repository&apos;s files.<file path="apps/auth-service/src/app/auth/auth.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AuthController } from &apos;./auth.controller&apos;;
+describe(&apos;AuthController&apos;, () =&gt; {
+  let controller: AuthController;
+  beforeEach(async () =&gt; {
+    const module: TestingModule = await Test.createTestingModule({
+      controllers: [AuthController],
+    }).compile();
+    controller = module.get&lt;AuthController&gt;(AuthController);
+  });
+  it(&apos;should be defined&apos;, () =&gt; {
+    expect(controller).toBeDefined();
+  });
+});</file><file path="apps/auth-service/src/app/auth/auth.controller.ts">import { Body, Controller, Post } from &apos;@nestjs/common&apos;;
+import { AuthService } from &apos;./auth.service&apos;;
+import { LoginDto, RegisterDto } from &apos;@atomicflow/common&apos;;
+@Controller(&apos;auth&apos;)
+export class AuthController {
+  constructor(private authService: AuthService) {}
+  @Post(&apos;register&apos;)
+  async register(@Body() dto: RegisterDto) {
+    return this.authService.register(dto);
+  }
+  @Post(&apos;login&apos;)
+  async login(@Body() dto: LoginDto) {
+    return this.authService.login(dto);
+  }
+}</file><file path="apps/auth-service/src/app/auth/auth.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { AuthController } from &apos;./auth.controller&apos;;
+import { AuthService } from &apos;./auth.service&apos;;
+import { PassportModule } from &apos;@nestjs/passport&apos;;
+import { JwtModule } from &apos;@nestjs/jwt&apos;;
+import { ConfigService } from &apos;@nestjs/config&apos;;
+@Module({
+  imports: [
+    PassportModule.register({ defaultStrategy: &apos;jwt&apos; }),
+    JwtModule.registerAsync({
+      inject: [ConfigService],
+      useFactory: (configService: ConfigService) =&gt; ({
+        secret: configService.getOrThrow(&apos;JWT_SECRET&apos;),
+        signOptions: {
+          expiresIn: configService.getOrThrow(&apos;JWT_EXPIRATION&apos;),
+        },
+      }),
+    }),
+  ],
+  controllers: [AuthController],
+  providers: [AuthService],
+})
+export class AuthModule {}</file><file path="apps/auth-service/src/app/auth/auth.service.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AuthService } from &apos;./auth.service&apos;;
+describe(&apos;AuthService&apos;, () =&gt; {
+  let service: AuthService;
+  beforeEach(async () =&gt; {
+    const module: TestingModule = await Test.createTestingModule({
+      providers: [AuthService],
+    }).compile();
+    service = module.get&lt;AuthService&gt;(AuthService);
+  });
+  it(&apos;should be defined&apos;, () =&gt; {
+    expect(service).toBeDefined();
+  });
+});</file><file path="apps/auth-service/src/app/auth/auth.service.ts">import {
+  Injectable,
+  ConflictException,
+  UnauthorizedException,
+} from &apos;@nestjs/common&apos;;
+import { AuthPrismaService } from &apos;@atomicflow/database&apos;;
+import { RegisterDto, LoginDto } from &apos;@atomicflow/common&apos;;
+import * as argon2 from &apos;argon2&apos;;
+import { JwtService } from &apos;@nestjs/jwt&apos;;
+@Injectable()
+export class AuthService {
+  constructor(
+    private prisma: AuthPrismaService,
+    private jwtService: JwtService,
+  ) {}
+  async register(dto: RegisterDto) {
+    const existingUser = await this.prisma.user.findUnique({
+      where: { email: dto.email },
+    });
+    if (existingUser) {
+      throw new ConflictException(&apos;Email sudah terdaftar&apos;);
+    }
+    const hashedPassword = await argon2.hash(dto.password);
+    const user = await this.prisma.user.create({
+      data: {
+        email: dto.email,
+        password: hashedPassword,
+      },
+    });
+    return {
+      id: user.id,
+      email: user.email,
+      message: &apos;User registered successfully&apos;,
+    };
+  }
+  async login(dto: LoginDto) {
+    const user = await this.prisma.user.findUnique({
+      where: { email: dto.email },
+    });
+    if (!user) throw new UnauthorizedException(&apos;Email atau password salah&apos;);
+    const isMatch = await argon2.verify(user.password, dto.password);
+    if (!isMatch) throw new UnauthorizedException(&apos;Email atau password salah&apos;);
+    const payload = { sub: user.id, email: user.email };
+    const token = this.jwtService.sign(payload);
+    return {
+      access_token: token,
+    };
+  }
+}</file><file path="libs/database/src/attendance/attendance-prisma.module.ts">import { Module, Global } from &apos;@nestjs/common&apos;;
+import { AttendancePrismaService } from &apos;./attendance-prisma.service&apos;;
+@Global()
+@Module({
+  providers: [AttendancePrismaService],
+  exports: [AttendancePrismaService],
+})
+export class AttendancePrismaModule {}</file><file path="libs/database/src/attendance/attendance-prisma.service.ts">import {
+  Injectable,
+  Logger,
+  OnModuleDestroy,
+  OnModuleInit,
+} from &apos;@nestjs/common&apos;;
+import { PrismaPg } from &apos;@prisma/adapter-pg&apos;;
+import { env } from &apos;prisma/config&apos;;
+import { Pool } from &apos;pg&apos;;
+import { PrismaClient } from &apos;./generated/prisma&apos;;
+@Injectable()
+export class AttendancePrismaService
+  extends PrismaClient
+  implements OnModuleInit, OnModuleDestroy
+{
+  private readonly logger = new Logger(AttendancePrismaService.name);
+  constructor() {
+    const pool = new Pool({ connectionString: env(&apos;DATABASE_ATTENDANCE_URL&apos;) });
+    const adapter = new PrismaPg(pool);
+    super({
+      adapter,
+      log: [&apos;query&apos;, &apos;info&apos;, &apos;warn&apos;, &apos;error&apos;],
+      errorFormat: &apos;pretty&apos;,
+    });
+  }
+  async onModuleInit() {
+    await this.$connect();
+    this.logger.log(&apos;✅ Database connected&apos;);
+  }
+  async onModuleDestroy() {
+    await this.$disconnect();
+    this.logger.warn(&apos;❌ Database disconnected&apos;);
+  }
+}</file><file path="libs/database/src/auth/auth-prisma.module.ts">import { Module, Global } from &apos;@nestjs/common&apos;;
+import { AuthPrismaService } from &apos;./auth-prisma.service&apos;;
+@Global()
+@Module({
+  providers: [AuthPrismaService],
+  exports: [AuthPrismaService],
+})
+export class AuthPrismaModule {}</file><file path="libs/database/src/auth/auth-prisma.service.ts">import {
+  Injectable,
+  Logger,
+  OnModuleDestroy,
+  OnModuleInit,
+} from &apos;@nestjs/common&apos;;
+import { PrismaPg } from &apos;@prisma/adapter-pg&apos;;
+import { env } from &apos;prisma/config&apos;;
+import { Pool } from &apos;pg&apos;;
+import { PrismaClient } from &apos;./generated/prisma/index&apos;;
+@Injectable()
+export class AuthPrismaService
+  extends PrismaClient
+  implements OnModuleInit, OnModuleDestroy
+{
+  private readonly logger = new Logger(AuthPrismaService.name);
+  constructor() {
+    const pool = new Pool({ connectionString: env(&apos;DATABASE_URL_AUTH&apos;) });
+    const adapter = new PrismaPg(pool);
+    super({
+      adapter,
+      log: [&apos;query&apos;, &apos;info&apos;, &apos;warn&apos;, &apos;error&apos;],
+      errorFormat: &apos;pretty&apos;,
+    });
+  }
+  async onModuleInit() {
+    await this.$connect();
+    this.logger.log(&apos;✅ Database connected&apos;);
+  }
+  async onModuleDestroy() {
+    await this.$disconnect();
+    this.logger.warn(&apos;❌ Database disconnected&apos;);
+  }
+}</file><file path="libs/database/src/expense/expense-prisma.module.ts">import { Module, Global } from &apos;@nestjs/common&apos;;
+import { ExpensePrismaService } from &apos;./expense-prisma.service&apos;;
+@Global()
+@Module({
+  providers: [ExpensePrismaService],
+  exports: [ExpensePrismaService],
+})
+export class ExpensePrismaModule {}</file><file path="libs/database/src/expense/expense-prisma.service.ts">import {
+  Injectable,
+  Logger,
+  OnModuleDestroy,
+  OnModuleInit,
+} from &apos;@nestjs/common&apos;;
+import { PrismaPg } from &apos;@prisma/adapter-pg&apos;;
+import { env } from &apos;prisma/config&apos;;
+import { Pool } from &apos;pg&apos;;
+import { PrismaClient } from &apos;./generated/prisma&apos;;
+@Injectable()
+export class ExpensePrismaService
+  extends PrismaClient
+  implements OnModuleInit, OnModuleDestroy
+{
+  private readonly logger = new Logger(ExpensePrismaService.name);
+  constructor() {
+    const pool = new Pool({ connectionString: env(&apos;DATABASE_EXPENSE_URL&apos;) });
+    const adapter = new PrismaPg(pool);
+    super({
+      adapter,
+      log: [&apos;query&apos;, &apos;info&apos;, &apos;warn&apos;, &apos;error&apos;],
+      errorFormat: &apos;pretty&apos;,
+    });
+  }
+  async onModuleInit() {
+    await this.$connect();
+    this.logger.log(&apos;✅ Database connected&apos;);
+  }
+  async onModuleDestroy() {
+    await this.$disconnect();
+    this.logger.warn(&apos;❌ Database disconnected&apos;);
+  }
+}</file><file path="apps/api-gateway-e2e/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/api-gateway-e2e/jest.config.cts">export default {
+  displayName: &apos;api-gateway-e2e&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  globalSetup: &apos;&lt;rootDir&gt;/src/support/global-setup.ts&apos;,
+  globalTeardown: &apos;&lt;rootDir&gt;/src/support/global-teardown.ts&apos;,
+  setupFiles: [&apos;&lt;rootDir&gt;/src/support/test-setup.ts&apos;],
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [
+      &apos;ts-jest&apos;,
+      {
+        tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos;,
+      },
+    ],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/api-gateway-e2e&apos;,
+};</file><file path="apps/api-gateway-e2e/project.json">{
+  &quot;name&quot;: &quot;api-gateway-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;implicitDependencies&quot;: [&quot;api-gateway&quot;],
+  &quot;targets&quot;: {
+    &quot;e2e&quot;: {
+      &quot;executor&quot;: &quot;@nx/jest:jest&quot;,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/coverage/{e2eProjectRoot}&quot;],
+      &quot;options&quot;: {
+        &quot;jestConfig&quot;: &quot;apps/api-gateway-e2e/jest.config.cts&quot;,
+        &quot;passWithNoTests&quot;: true
+      },
+      &quot;dependsOn&quot;: [&quot;api-gateway:build&quot;, &quot;api-gateway:serve&quot;]
+    }
+  }
+}</file><file path="apps/api-gateway-e2e/src/api-gateway/api-gateway.spec.ts">import axios from &apos;axios&apos;;
+describe(&apos;GET /api&apos;, () =&gt; {
+  it(&apos;should return a message&apos;, async () =&gt; {
+    const res = await axios.get(`/api`);
+    expect(res.status).toBe(200);
+    expect(res.data).toEqual({ message: &apos;Hello API&apos; });
+  });
+});</file><file path="apps/api-gateway-e2e/src/support/global-setup.ts">import { waitForPortOpen } from &apos;@nx/node/utils&apos;;
+var __TEARDOWN_MESSAGE__: string;
+module.exports = async function () {
+  console.log(&apos;\nSetting up...\n&apos;);
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await waitForPortOpen(port, { host });
+  globalThis.__TEARDOWN_MESSAGE__ = &apos;\nTearing down...\n&apos;;
+};</file><file path="apps/api-gateway-e2e/src/support/global-teardown.ts">import { killPort } from &apos;@nx/node/utils&apos;;
+module.exports = async function () {
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await killPort(port);
+  console.log(globalThis.__TEARDOWN_MESSAGE__);
+};</file><file path="apps/api-gateway-e2e/src/support/test-setup.ts">import axios from &apos;axios&apos;;
+module.exports = async function () {
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ?? &apos;3000&apos;;
+  axios.defaults.baseURL = `http://${host}:${port}`;
+};</file><file path="apps/api-gateway-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/api-gateway-e2e/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;jest.config.ts&quot;, &quot;src/**/*.ts&quot;]
+}</file><file path="apps/api-gateway/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/api-gateway/jest.config.cts">module.exports = {
+  displayName: &apos;api-gateway&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;ts-jest&apos;, { tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos; }],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/apps/api-gateway&apos;,
+};</file><file path="apps/api-gateway/project.json">{
+  &quot;name&quot;: &quot;api-gateway&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/api-gateway/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;command&quot;: &quot;webpack-cli build&quot;,
+        &quot;args&quot;: [&quot;--node-env=production&quot;],
+        &quot;cwd&quot;: &quot;apps/api-gateway&quot;
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;args&quot;: [&quot;--node-env=development&quot;]
+        }
+      }
+    },
+    &quot;prune-lockfile&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:prune-lockfile&quot;,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/api-gateway/package.json&quot;,
+        &quot;{workspaceRoot}/dist/apps/api-gateway/package-lock.json&quot;
+      ],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;copy-workspace-modules&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/dist/apps/api-gateway/workspace_modules&quot;],
+      &quot;executor&quot;: &quot;@nx/js:copy-workspace-modules&quot;,
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;prune&quot;: {
+      &quot;dependsOn&quot;: [&quot;prune-lockfile&quot;, &quot;copy-workspace-modules&quot;],
+      &quot;executor&quot;: &quot;nx:noop&quot;
+    },
+    &quot;serve&quot;: {
+      &quot;continuous&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:node&quot;,
+      &quot;defaultConfiguration&quot;: &quot;development&quot;,
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;api-gateway:build&quot;,
+        &quot;runBuildTargetDependencies&quot;: false
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;buildTarget&quot;: &quot;api-gateway:build:development&quot;
+        },
+        &quot;production&quot;: {
+          &quot;buildTarget&quot;: &quot;api-gateway:build:production&quot;
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;options&quot;: {
+        &quot;passWithNoTests&quot;: true
+      }
+    }
+  }
+}</file><file path="apps/api-gateway/src/app/app.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppController&apos;, () =&gt; {
+  let app: TestingModule;
+  beforeAll(async () =&gt; {
+    app = await Test.createTestingModule({
+      controllers: [AppController],
+      providers: [AppService],
+    }).compile();
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      const appController = app.get&lt;AppController&gt;(AppController);
+      expect(appController.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/api-gateway/src/app/app.controller.ts">import { Controller, Get } from &apos;@nestjs/common&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Controller()
+export class AppController {
+  constructor(private readonly appService: AppService) {}
+  @Get()
+  getData() {
+    return this.appService.getData();
+  }
+}</file><file path="apps/api-gateway/src/app/app.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Module({
+  imports: [],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}</file><file path="apps/api-gateway/src/app/app.service.spec.ts">import { Test } from &apos;@nestjs/testing&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppService&apos;, () =&gt; {
+  let service: AppService;
+  beforeAll(async () =&gt; {
+    const app = await Test.createTestingModule({
+      providers: [AppService],
+    }).compile();
+    service = app.get&lt;AppService&gt;(AppService);
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      expect(service.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/api-gateway/src/app/app.service.ts">import { Injectable } from &apos;@nestjs/common&apos;;
+@Injectable()
+export class AppService {
+  getData(): { message: string } {
+    return { message: &apos;Hello API&apos; };
+  }
+}</file><file path="apps/api-gateway/src/assets/.gitkeep"></file><file path="apps/api-gateway/src/main.ts">import { Logger } from &apos;@nestjs/common&apos;;
+import { NestFactory } from &apos;@nestjs/core&apos;;
+import { AppModule } from &apos;./app/app.module&apos;;
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const globalPrefix = &apos;api&apos;;
+  app.setGlobalPrefix(globalPrefix);
+  const port = process.env.PORT || 3000;
+  await app.listen(port);
+  Logger.log(
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+  );
+}
+bootstrap();</file><file path="apps/api-gateway/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;node&quot;],
+    &quot;experimentalDecorators&quot;: true,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;target&quot;: &quot;es2021&quot;,
+    &quot;moduleResolution&quot;: &quot;node&quot;
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="apps/api-gateway/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/api-gateway/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/api-gateway/webpack.config.js">const { NxAppWebpackPlugin } = require(&apos;@nx/webpack/app-plugin&apos;);
+const { join } = require(&apos;path&apos;);
+module.exports = {
+  output: {
+    path: join(__dirname, &apos;../../dist/apps/api-gateway&apos;),
+    clean: true,
+    ...(process.env.NODE_ENV !== &apos;production&apos; &amp;&amp; {
+      devtoolModuleFilenameTemplate: &apos;[absolute-resource-path]&apos;,
+    }),
+  },
+  plugins: [
+    new NxAppWebpackPlugin({
+      target: &apos;node&apos;,
+      compiler: &apos;tsc&apos;,
+      main: &apos;./src/main.ts&apos;,
+      tsConfig: &apos;./tsconfig.app.json&apos;,
+      assets: [&apos;./src/assets&apos;],
+      optimization: false,
+      outputHashing: &apos;none&apos;,
+      generatePackageJson: true,
+      sourceMap: true,
+    }),
+  ],
+};</file><file path="apps/attendance-service-e2e/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/attendance-service-e2e/jest.config.cts">export default {
+  displayName: &apos;attendance-service-e2e&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  globalSetup: &apos;&lt;rootDir&gt;/src/support/global-setup.ts&apos;,
+  globalTeardown: &apos;&lt;rootDir&gt;/src/support/global-teardown.ts&apos;,
+  setupFiles: [&apos;&lt;rootDir&gt;/src/support/test-setup.ts&apos;],
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [
+      &apos;ts-jest&apos;,
+      {
+        tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos;,
+      },
+    ],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/attendance-service-e2e&apos;,
+};</file><file path="apps/attendance-service-e2e/project.json">{
+  &quot;name&quot;: &quot;attendance-service-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;implicitDependencies&quot;: [&quot;attendance-service&quot;],
+  &quot;targets&quot;: {
+    &quot;e2e&quot;: {
+      &quot;executor&quot;: &quot;@nx/jest:jest&quot;,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/coverage/{e2eProjectRoot}&quot;],
+      &quot;options&quot;: {
+        &quot;jestConfig&quot;: &quot;apps/attendance-service-e2e/jest.config.cts&quot;,
+        &quot;passWithNoTests&quot;: true
+      },
+      &quot;dependsOn&quot;: [&quot;attendance-service:build&quot;, &quot;attendance-service:serve&quot;]
+    }
+  }
+}</file><file path="apps/attendance-service-e2e/src/attendance-service/attendance-service.spec.ts">import axios from &apos;axios&apos;;
+describe(&apos;GET /api&apos;, () =&gt; {
+  it(&apos;should return a message&apos;, async () =&gt; {
+    const res = await axios.get(`/api`);
+    expect(res.status).toBe(200);
+    expect(res.data).toEqual({ message: &apos;Hello API&apos; });
+  });
+});</file><file path="apps/attendance-service-e2e/src/support/global-setup.ts">import { waitForPortOpen } from &apos;@nx/node/utils&apos;;
+var __TEARDOWN_MESSAGE__: string;
+module.exports = async function () {
+  console.log(&apos;\nSetting up...\n&apos;);
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await waitForPortOpen(port, { host });
+  globalThis.__TEARDOWN_MESSAGE__ = &apos;\nTearing down...\n&apos;;
+};</file><file path="apps/attendance-service-e2e/src/support/global-teardown.ts">import { killPort } from &apos;@nx/node/utils&apos;;
+module.exports = async function () {
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await killPort(port);
+  console.log(globalThis.__TEARDOWN_MESSAGE__);
+};</file><file path="apps/attendance-service-e2e/src/support/test-setup.ts">import axios from &apos;axios&apos;;
+module.exports = async function () {
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ?? &apos;3000&apos;;
+  axios.defaults.baseURL = `http://${host}:${port}`;
+};</file><file path="apps/attendance-service-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/attendance-service-e2e/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;jest.config.ts&quot;, &quot;src/**/*.ts&quot;]
+}</file><file path="apps/attendance-service/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/attendance-service/jest.config.cts">module.exports = {
+  displayName: &apos;attendance-service&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;ts-jest&apos;, { tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos; }],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/apps/attendance-service&apos;,
+};</file><file path="apps/attendance-service/project.json">{
+  &quot;name&quot;: &quot;attendance-service&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/attendance-service/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;dependsOn&quot;: [&quot;^build&quot;, &quot;database:generate-attendance&quot;],
+      &quot;options&quot;: {
+        &quot;command&quot;: &quot;webpack-cli build&quot;,
+        &quot;args&quot;: [&quot;--node-env=production&quot;],
+        &quot;cwd&quot;: &quot;apps/attendance-service&quot;
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;args&quot;: [&quot;--node-env=development&quot;]
+        }
+      }
+    },
+    &quot;prune-lockfile&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:prune-lockfile&quot;,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/attendance-service/package.json&quot;,
+        &quot;{workspaceRoot}/dist/apps/attendance-service/package-lock.json&quot;
+      ],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;copy-workspace-modules&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/attendance-service/workspace_modules&quot;
+      ],
+      &quot;executor&quot;: &quot;@nx/js:copy-workspace-modules&quot;,
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;prune&quot;: {
+      &quot;dependsOn&quot;: [&quot;prune-lockfile&quot;, &quot;copy-workspace-modules&quot;],
+      &quot;executor&quot;: &quot;nx:noop&quot;
+    },
+    &quot;serve&quot;: {
+      &quot;continuous&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:node&quot;,
+      &quot;defaultConfiguration&quot;: &quot;development&quot;,
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;attendance-service:build&quot;,
+        &quot;runBuildTargetDependencies&quot;: true
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;buildTarget&quot;: &quot;attendance-service:build:development&quot;
+        },
+        &quot;production&quot;: {
+          &quot;buildTarget&quot;: &quot;attendance-service:build:production&quot;
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;options&quot;: {
+        &quot;passWithNoTests&quot;: true
+      }
+    }
+  }
+}</file><file path="apps/attendance-service/src/app/app.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppController&apos;, () =&gt; {
+  let app: TestingModule;
+  beforeAll(async () =&gt; {
+    app = await Test.createTestingModule({
+      controllers: [AppController],
+      providers: [AppService],
+    }).compile();
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      const appController = app.get&lt;AppController&gt;(AppController);
+      expect(appController.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/attendance-service/src/app/app.controller.ts">import { Controller, Get } from &apos;@nestjs/common&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Controller()
+export class AppController {
+  constructor(private readonly appService: AppService) {}
+  @Get()
+  getData() {
+    return this.appService.getData();
+  }
+}</file><file path="apps/attendance-service/src/app/app.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Module({
+  imports: [],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}</file><file path="apps/attendance-service/src/app/app.service.spec.ts">import { Test } from &apos;@nestjs/testing&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppService&apos;, () =&gt; {
+  let service: AppService;
+  beforeAll(async () =&gt; {
+    const app = await Test.createTestingModule({
+      providers: [AppService],
+    }).compile();
+    service = app.get&lt;AppService&gt;(AppService);
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      expect(service.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/attendance-service/src/app/app.service.ts">import { Injectable } from &apos;@nestjs/common&apos;;
+@Injectable()
+export class AppService {
+  getData(): { message: string } {
+    return { message: &apos;Hello API&apos; };
+  }
+}</file><file path="apps/attendance-service/src/assets/.gitkeep"></file><file path="apps/attendance-service/src/main.ts">import { Logger } from &apos;@nestjs/common&apos;;
+import { NestFactory } from &apos;@nestjs/core&apos;;
+import { AppModule } from &apos;./app/app.module&apos;;
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const globalPrefix = &apos;api&apos;;
+  app.setGlobalPrefix(globalPrefix);
+  const port = process.env.PORT || 3000;
+  await app.listen(port);
+  Logger.log(
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+  );
+}
+bootstrap();</file><file path="apps/attendance-service/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;node&quot;],
+    &quot;experimentalDecorators&quot;: true,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;target&quot;: &quot;es2021&quot;,
+    &quot;moduleResolution&quot;: &quot;node&quot;
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="apps/attendance-service/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/attendance-service/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/attendance-service/webpack.config.js">const { NxAppWebpackPlugin } = require(&apos;@nx/webpack/app-plugin&apos;);
+const { join } = require(&apos;path&apos;);
+module.exports = {
+  output: {
+    path: join(__dirname, &apos;../../dist/apps/attendance-service&apos;),
+    clean: true,
+    ...(process.env.NODE_ENV !== &apos;production&apos; &amp;&amp; {
+      devtoolModuleFilenameTemplate: &apos;[absolute-resource-path]&apos;,
+    }),
+  },
+  plugins: [
+    new NxAppWebpackPlugin({
+      target: &apos;node&apos;,
+      compiler: &apos;tsc&apos;,
+      main: &apos;./src/main.ts&apos;,
+      tsConfig: &apos;./tsconfig.app.json&apos;,
+      assets: [&apos;./src/assets&apos;],
+      optimization: false,
+      outputHashing: &apos;none&apos;,
+      generatePackageJson: true,
+      sourceMap: true,
+    }),
+  ],
+};</file><file path="apps/auth-service-e2e/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/auth-service-e2e/jest.config.cts">export default {
+  displayName: &apos;auth-service-e2e&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  globalSetup: &apos;&lt;rootDir&gt;/src/support/global-setup.ts&apos;,
+  globalTeardown: &apos;&lt;rootDir&gt;/src/support/global-teardown.ts&apos;,
+  setupFiles: [&apos;&lt;rootDir&gt;/src/support/test-setup.ts&apos;],
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [
+      &apos;ts-jest&apos;,
+      {
+        tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos;,
+      },
+    ],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/auth-service-e2e&apos;,
+};</file><file path="apps/auth-service-e2e/project.json">{
+  &quot;name&quot;: &quot;auth-service-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;implicitDependencies&quot;: [&quot;auth-service&quot;],
+  &quot;targets&quot;: {
+    &quot;e2e&quot;: {
+      &quot;executor&quot;: &quot;@nx/jest:jest&quot;,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/coverage/{e2eProjectRoot}&quot;],
+      &quot;options&quot;: {
+        &quot;jestConfig&quot;: &quot;apps/auth-service-e2e/jest.config.cts&quot;,
+        &quot;passWithNoTests&quot;: true
+      },
+      &quot;dependsOn&quot;: [&quot;auth-service:build&quot;, &quot;auth-service:serve&quot;]
+    }
+  }
+}</file><file path="apps/auth-service-e2e/src/auth-service/auth-service.spec.ts">import axios from &apos;axios&apos;;
+describe(&apos;GET /api&apos;, () =&gt; {
+  it(&apos;should return a message&apos;, async () =&gt; {
+    const res = await axios.get(`/api`);
+    expect(res.status).toBe(200);
+    expect(res.data).toEqual({ message: &apos;Hello API&apos; });
+  });
+});</file><file path="apps/auth-service-e2e/src/support/global-setup.ts">import { waitForPortOpen } from &apos;@nx/node/utils&apos;;
+var __TEARDOWN_MESSAGE__: string;
+module.exports = async function () {
+  console.log(&apos;\nSetting up...\n&apos;);
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await waitForPortOpen(port, { host });
+  globalThis.__TEARDOWN_MESSAGE__ = &apos;\nTearing down...\n&apos;;
+};</file><file path="apps/auth-service-e2e/src/support/global-teardown.ts">import { killPort } from &apos;@nx/node/utils&apos;;
+module.exports = async function () {
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await killPort(port);
+  console.log(globalThis.__TEARDOWN_MESSAGE__);
+};</file><file path="apps/auth-service-e2e/src/support/test-setup.ts">import axios from &apos;axios&apos;;
+module.exports = async function () {
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ?? &apos;3000&apos;;
+  axios.defaults.baseURL = `http://${host}:${port}`;
+};</file><file path="apps/auth-service-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/auth-service-e2e/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;jest.config.ts&quot;, &quot;src/**/*.ts&quot;]
+}</file><file path="apps/auth-service/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/auth-service/jest.config.cts">module.exports = {
+  displayName: &apos;auth-service&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;ts-jest&apos;, { tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos; }],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/apps/auth-service&apos;,
+};</file><file path="apps/auth-service/project.json">{
+  &quot;name&quot;: &quot;auth-service&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/auth-service/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;command&quot;: &quot;webpack-cli build&quot;,
+        &quot;args&quot;: [&quot;--node-env=production&quot;],
+        &quot;cwd&quot;: &quot;apps/auth-service&quot;
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;args&quot;: [&quot;--node-env=development&quot;]
+        }
+      }
+    },
+    &quot;prune-lockfile&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:prune-lockfile&quot;,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/auth-service/package.json&quot;,
+        &quot;{workspaceRoot}/dist/apps/auth-service/package-lock.json&quot;
+      ],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;copy-workspace-modules&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/dist/apps/auth-service/workspace_modules&quot;],
+      &quot;executor&quot;: &quot;@nx/js:copy-workspace-modules&quot;,
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;prune&quot;: {
+      &quot;dependsOn&quot;: [&quot;prune-lockfile&quot;, &quot;copy-workspace-modules&quot;],
+      &quot;executor&quot;: &quot;nx:noop&quot;
+    },
+    &quot;serve&quot;: {
+      &quot;continuous&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:node&quot;,
+      &quot;defaultConfiguration&quot;: &quot;development&quot;,
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;auth-service:build&quot;,
+        &quot;runBuildTargetDependencies&quot;: true
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;buildTarget&quot;: &quot;auth-service:build:development&quot;
+        },
+        &quot;production&quot;: {
+          &quot;buildTarget&quot;: &quot;auth-service:build:production&quot;
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;options&quot;: {
+        &quot;passWithNoTests&quot;: true
+      }
+    }
+  }
+}</file><file path="apps/auth-service/src/app/app.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppController&apos;, () =&gt; {
+  let app: TestingModule;
+  beforeAll(async () =&gt; {
+    app = await Test.createTestingModule({
+      controllers: [AppController],
+      providers: [AppService],
+    }).compile();
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      const appController = app.get&lt;AppController&gt;(AppController);
+      expect(appController.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/auth-service/src/app/app.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { ConfigModule } from &apos;@nestjs/config&apos;;
+import { AuthPrismaModule } from &apos;@atomicflow/database&apos;;
+import { AuthModule } from &apos;./auth/auth.module&apos;;
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      isGlobal: true,
+    }),
+    AuthModule,
+    AuthPrismaModule,
+  ],
+})
+export class AppModule {}</file><file path="apps/auth-service/src/assets/.gitkeep"></file><file path="apps/auth-service/src/main.ts">import { Logger } from &apos;@nestjs/common&apos;;
+import { NestFactory } from &apos;@nestjs/core&apos;;
+import { AppModule } from &apos;./app/app.module&apos;;
+import { DocumentBuilder, SwaggerModule } from &apos;@nestjs/swagger&apos;;
+import { cleanupOpenApiDoc } from &apos;nestjs-zod&apos;;
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const globalPrefix = &apos;api&apos;;
+  app.setGlobalPrefix(globalPrefix);
+  const port = 3000;
+  const config = new DocumentBuilder()
+    .setTitle(&apos;AtomicFlow Microservices - Auth Service&apos;)
+    .setDescription(&apos;AtomicFlow Microservices - Auth Service&apos;)
+    .addTag(&apos;Health&apos;)
+    .addBearerAuth()
+    .setVersion(&apos;1.0&apos;)
+    .build();
+  const document = SwaggerModule.createDocument(app, config);
+  SwaggerModule.setup(&apos;api/docs&apos;, app, cleanupOpenApiDoc(document));
+  await app.listen(port);
+  Logger.log(
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+  );
+}
+bootstrap();</file><file path="apps/auth-service/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;node&quot;],
+    &quot;experimentalDecorators&quot;: true,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;target&quot;: &quot;es2021&quot;,
+    &quot;moduleResolution&quot;: &quot;node&quot;
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="apps/auth-service/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/auth-service/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/expense-service-e2e/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/expense-service-e2e/jest.config.cts">export default {
+  displayName: &apos;expense-service-e2e&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  globalSetup: &apos;&lt;rootDir&gt;/src/support/global-setup.ts&apos;,
+  globalTeardown: &apos;&lt;rootDir&gt;/src/support/global-teardown.ts&apos;,
+  setupFiles: [&apos;&lt;rootDir&gt;/src/support/test-setup.ts&apos;],
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [
+      &apos;ts-jest&apos;,
+      {
+        tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos;,
+      },
+    ],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/expense-service-e2e&apos;,
+};</file><file path="apps/expense-service-e2e/project.json">{
+  &quot;name&quot;: &quot;expense-service-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;implicitDependencies&quot;: [&quot;expense-service&quot;],
+  &quot;targets&quot;: {
+    &quot;e2e&quot;: {
+      &quot;executor&quot;: &quot;@nx/jest:jest&quot;,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/coverage/{e2eProjectRoot}&quot;],
+      &quot;options&quot;: {
+        &quot;jestConfig&quot;: &quot;apps/expense-service-e2e/jest.config.cts&quot;,
+        &quot;passWithNoTests&quot;: true
+      },
+      &quot;dependsOn&quot;: [&quot;expense-service:build&quot;, &quot;expense-service:serve&quot;]
+    }
+  }
+}</file><file path="apps/expense-service-e2e/src/expense-service/expense-service.spec.ts">import axios from &apos;axios&apos;;
+describe(&apos;GET /api&apos;, () =&gt; {
+  it(&apos;should return a message&apos;, async () =&gt; {
+    const res = await axios.get(`/api`);
+    expect(res.status).toBe(200);
+    expect(res.data).toEqual({ message: &apos;Hello API&apos; });
+  });
+});</file><file path="apps/expense-service-e2e/src/support/global-setup.ts">import { waitForPortOpen } from &apos;@nx/node/utils&apos;;
+var __TEARDOWN_MESSAGE__: string;
+module.exports = async function () {
+  console.log(&apos;\nSetting up...\n&apos;);
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await waitForPortOpen(port, { host });
+  globalThis.__TEARDOWN_MESSAGE__ = &apos;\nTearing down...\n&apos;;
+};</file><file path="apps/expense-service-e2e/src/support/global-teardown.ts">import { killPort } from &apos;@nx/node/utils&apos;;
+module.exports = async function () {
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await killPort(port);
+  console.log(globalThis.__TEARDOWN_MESSAGE__);
+};</file><file path="apps/expense-service-e2e/src/support/test-setup.ts">import axios from &apos;axios&apos;;
+module.exports = async function () {
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ?? &apos;3000&apos;;
+  axios.defaults.baseURL = `http://${host}:${port}`;
+};</file><file path="apps/expense-service-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/expense-service-e2e/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;jest.config.ts&quot;, &quot;src/**/*.ts&quot;]
+}</file><file path="apps/expense-service/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/expense-service/jest.config.cts">module.exports = {
+  displayName: &apos;expense-service&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;ts-jest&apos;, { tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos; }],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/apps/expense-service&apos;,
+};</file><file path="apps/expense-service/project.json">{
+  &quot;name&quot;: &quot;expense-service&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/expense-service/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;dependsOn&quot;: [&quot;^build&quot;, &quot;database:generate-expense&quot;],
+      &quot;options&quot;: {
+        &quot;command&quot;: &quot;webpack-cli build&quot;,
+        &quot;args&quot;: [&quot;--node-env=production&quot;],
+        &quot;cwd&quot;: &quot;apps/expense-service&quot;
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;args&quot;: [&quot;--node-env=development&quot;]
+        }
+      }
+    },
+    &quot;prune-lockfile&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:prune-lockfile&quot;,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/expense-service/package.json&quot;,
+        &quot;{workspaceRoot}/dist/apps/expense-service/package-lock.json&quot;
+      ],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;copy-workspace-modules&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/expense-service/workspace_modules&quot;
+      ],
+      &quot;executor&quot;: &quot;@nx/js:copy-workspace-modules&quot;,
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;prune&quot;: {
+      &quot;dependsOn&quot;: [&quot;prune-lockfile&quot;, &quot;copy-workspace-modules&quot;],
+      &quot;executor&quot;: &quot;nx:noop&quot;
+    },
+    &quot;serve&quot;: {
+      &quot;continuous&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:node&quot;,
+      &quot;defaultConfiguration&quot;: &quot;development&quot;,
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;expense-service:build&quot;,
+        &quot;runBuildTargetDependencies&quot;: true
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;buildTarget&quot;: &quot;expense-service:build:development&quot;
+        },
+        &quot;production&quot;: {
+          &quot;buildTarget&quot;: &quot;expense-service:build:production&quot;
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;options&quot;: {
+        &quot;passWithNoTests&quot;: true
+      }
+    }
+  }
+}</file><file path="apps/expense-service/src/app/app.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppController&apos;, () =&gt; {
+  let app: TestingModule;
+  beforeAll(async () =&gt; {
+    app = await Test.createTestingModule({
+      controllers: [AppController],
+      providers: [AppService],
+    }).compile();
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      const appController = app.get&lt;AppController&gt;(AppController);
+      expect(appController.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/expense-service/src/app/app.controller.ts">import { Controller, Get } from &apos;@nestjs/common&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Controller()
+export class AppController {
+  constructor(private readonly appService: AppService) {}
+  @Get()
+  getData() {
+    return this.appService.getData();
+  }
+}</file><file path="apps/expense-service/src/app/app.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Module({
+  imports: [],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}</file><file path="apps/expense-service/src/app/app.service.spec.ts">import { Test } from &apos;@nestjs/testing&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppService&apos;, () =&gt; {
+  let service: AppService;
+  beforeAll(async () =&gt; {
+    const app = await Test.createTestingModule({
+      providers: [AppService],
+    }).compile();
+    service = app.get&lt;AppService&gt;(AppService);
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      expect(service.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/expense-service/src/app/app.service.ts">import { Injectable } from &apos;@nestjs/common&apos;;
+@Injectable()
+export class AppService {
+  getData(): { message: string } {
+    return { message: &apos;Hello API&apos; };
+  }
+}</file><file path="apps/expense-service/src/assets/.gitkeep"></file><file path="apps/expense-service/src/main.ts">import { Logger } from &apos;@nestjs/common&apos;;
+import { NestFactory } from &apos;@nestjs/core&apos;;
+import { AppModule } from &apos;./app/app.module&apos;;
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const globalPrefix = &apos;api&apos;;
+  app.setGlobalPrefix(globalPrefix);
+  const port = process.env.PORT || 3000;
+  await app.listen(port);
+  Logger.log(
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+  );
+}
+bootstrap();</file><file path="apps/expense-service/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;node&quot;],
+    &quot;experimentalDecorators&quot;: true,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;target&quot;: &quot;es2021&quot;,
+    &quot;moduleResolution&quot;: &quot;node&quot;
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="apps/expense-service/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/expense-service/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/expense-service/webpack.config.js">const { NxAppWebpackPlugin } = require(&apos;@nx/webpack/app-plugin&apos;);
+const { join } = require(&apos;path&apos;);
+module.exports = {
+  output: {
+    path: join(__dirname, &apos;../../dist/apps/expense-service&apos;),
+    clean: true,
+    ...(process.env.NODE_ENV !== &apos;production&apos; &amp;&amp; {
+      devtoolModuleFilenameTemplate: &apos;[absolute-resource-path]&apos;,
+    }),
+  },
+  plugins: [
+    new NxAppWebpackPlugin({
+      target: &apos;node&apos;,
+      compiler: &apos;tsc&apos;,
+      main: &apos;./src/main.ts&apos;,
+      tsConfig: &apos;./tsconfig.app.json&apos;,
+      assets: [&apos;./src/assets&apos;],
+      optimization: false,
+      outputHashing: &apos;none&apos;,
+      generatePackageJson: true,
+      sourceMap: true,
+    }),
+  ],
+};</file><file path="apps/frontend-e2e/cypress.config.ts">import { nxE2EPreset } from &apos;@nx/cypress/plugins/cypress-preset&apos;;
+import { defineConfig } from &apos;cypress&apos;;
+export default defineConfig({
+  e2e: {
+    ...nxE2EPreset(__filename, {
+      cypressDir: &apos;src&apos;,
+      bundler: &apos;vite&apos;,
+      webServerCommands: {
+        default: &apos;npx nx run frontend:dev&apos;,
+        production: &apos;npx nx run frontend:preview&apos;,
+      },
+      ciWebServerCommand: &apos;npx nx run frontend:preview&apos;,
+      ciBaseUrl: &apos;http://localhost:4200&apos;,
+    }),
+    baseUrl: &apos;http://localhost:4200&apos;,
+  },
+});</file><file path="apps/frontend-e2e/eslint.config.mjs">import cypress from &apos;eslint-plugin-cypress/flat&apos;;
+import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [
+  cypress.configs[&apos;recommended&apos;],
+  ...baseConfig,
+  {
+    // Override or add rules here
+    rules: {},
+  },
+];</file><file path="apps/frontend-e2e/project.json">{
+  &quot;name&quot;: &quot;frontend-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/frontend-e2e/src&quot;,
+  &quot;tags&quot;: [],
+  &quot;implicitDependencies&quot;: [&quot;frontend&quot;],
+  &quot;// targets&quot;: &quot;to see all targets run: nx show project frontend-e2e --web&quot;,
+  &quot;targets&quot;: {}
+}</file><file path="apps/frontend-e2e/src/e2e/app.cy.ts">import { getGreeting } from &apos;../support/app.po&apos;;
+describe(&apos;frontend-e2e&apos;, () =&gt; {
+  beforeEach(() =&gt; cy.visit(&apos;/&apos;));
+  it(&apos;should display welcome message&apos;, () =&gt; {
+    cy.login(&apos;my-email@something.com&apos;, &apos;myPassword&apos;);
+    getGreeting().contains(/Welcome/);
+  });
+});</file><file path="apps/frontend-e2e/src/fixtures/example.json">{
+  &quot;name&quot;: &quot;Using fixtures to represent data&quot;,
+  &quot;email&quot;: &quot;hello@cypress.io&quot;,
+  &quot;body&quot;: &quot;Fixtures are a great way to mock data for responses to routes&quot;
+}</file><file path="apps/frontend-e2e/src/support/app.po.ts">export const getGreeting = () =&gt; cy.get(&apos;h1&apos;);</file><file path="apps/frontend-e2e/src/support/commands.ts">declare namespace Cypress {
+  interface Chainable&lt;Subject&gt; {
+    login(email: string, password: string): void;
+  }
+}
+Cypress.Commands.add(&apos;login&apos;, (email, password) =&gt; {
+  console.log(&apos;Custom command example: Login&apos;, email, password);
+});</file><file path="apps/frontend-e2e/src/support/e2e.ts">import &apos;./commands&apos;;</file><file path="apps/frontend-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;allowJs&quot;: true,
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;cypress&quot;, &quot;node&quot;],
+    &quot;sourceMap&quot;: false
+  },
+  &quot;include&quot;: [
+    &quot;**/*.ts&quot;,
+    &quot;**/*.js&quot;,
+    &quot;cypress.config.ts&quot;,
+    &quot;**/*.cy.ts&quot;,
+    &quot;**/*.cy.tsx&quot;,
+    &quot;**/*.cy.js&quot;,
+    &quot;**/*.cy.jsx&quot;,
+    &quot;**/*.d.ts&quot;
+  ]
+}</file><file path="apps/frontend/eslint.config.mjs">import nx from &apos;@nx/eslint-plugin&apos;;
+import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [
+  ...baseConfig,
+  ...nx.configs[&apos;flat/react&apos;],
+  {
+    files: [&apos;**/*.ts&apos;, &apos;**/*.tsx&apos;, &apos;**/*.js&apos;, &apos;**/*.jsx&apos;],
+    // Override or add rules here
+    rules: {},
+  },
+];</file><file path="apps/frontend/index.html">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot; /&gt;
+    &lt;title&gt;Frontend&lt;/title&gt;
+    &lt;base href=&quot;/&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot; /&gt;
+    &lt;link rel=&quot;icon&quot; type=&quot;image/x-icon&quot; href=&quot;/favicon.ico&quot; /&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/src/styles.css&quot; /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;
+    &lt;script type=&quot;module&quot; src=&quot;/src/main.tsx&quot;&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</file><file path="apps/frontend/project.json">{
+  &quot;name&quot;: &quot;frontend&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/frontend/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;// targets&quot;: &quot;to see all targets run: nx show project frontend --web&quot;,
+  &quot;targets&quot;: {}
+}</file><file path="apps/frontend/src/app/app.module.css"></file><file path="apps/frontend/src/app/app.spec.tsx">import { render } from &apos;@testing-library/react&apos;;
+import { BrowserRouter } from &apos;react-router-dom&apos;;
+import App from &apos;./app&apos;;
+describe(&apos;App&apos;, () =&gt; {
+  it(&apos;should render successfully&apos;, () =&gt; {
+    const { baseElement } = render(
+      &lt;BrowserRouter&gt;
+        &lt;App /&gt;
+      &lt;/BrowserRouter&gt;,
+    );
+    expect(baseElement).toBeTruthy();
+  });
+  it(&apos;should have a greeting as the title&apos;, () =&gt; {
+    const { getAllByText } = render(
+      &lt;BrowserRouter&gt;
+        &lt;App /&gt;
+      &lt;/BrowserRouter&gt;,
+    );
+    expect(
+      getAllByText(new RegExp(&apos;Welcome frontend&apos;, &apos;gi&apos;)).length &gt; 0,
+    ).toBeTruthy();
+  });
+});</file><file path="apps/frontend/src/app/app.tsx">import NxWelcome from &apos;./nx-welcome&apos;;
+import { Route, Routes, Link } from &apos;react-router-dom&apos;;
+export function App() {
+  return (
+    &lt;div&gt;
+      &lt;NxWelcome title=&quot;frontend&quot; /&gt;
+      {}
+      {}
+      {}
+      &lt;br /&gt;
+      &lt;hr /&gt;
+      &lt;br /&gt;
+      &lt;div role=&quot;navigation&quot;&gt;
+        &lt;ul&gt;
+          &lt;li&gt;
+            &lt;Link to=&quot;/&quot;&gt;Home&lt;/Link&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;Link to=&quot;/page-2&quot;&gt;Page 2&lt;/Link&gt;
+          &lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+      &lt;Routes&gt;
+        &lt;Route
+          path=&quot;/&quot;
+          element={
+            &lt;div&gt;
+              This is the generated root route.{&apos; &apos;}
+              &lt;Link to=&quot;/page-2&quot;&gt;Click here for page 2.&lt;/Link&gt;
+            &lt;/div&gt;
+          }
+        /&gt;
+        &lt;Route
+          path=&quot;/page-2&quot;
+          element={
+            &lt;div&gt;
+              &lt;Link to=&quot;/&quot;&gt;Click here to go back to root page.&lt;/Link&gt;
+            &lt;/div&gt;
+          }
+        /&gt;
+      &lt;/Routes&gt;
+      {}
+    &lt;/div&gt;
+  );
+}
+export default App;</file><file path="apps/frontend/src/app/nx-welcome.tsx">export function NxWelcome({ title }: { title: string }) {
+  return (
+    &lt;&gt;
+      &lt;style
+        dangerouslySetInnerHTML={{
+          __html: `
+    html {
+      -webkit-text-size-adjust: 100%;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, &apos;Noto Sans&apos;, sans-serif,
+      &apos;Apple Color Emoji&apos;, &apos;Segoe UI Emoji&apos;, &apos;Segoe UI Symbol&apos;,
+      &apos;Noto Color Emoji&apos;;
+      line-height: 1.5;
+      tab-size: 4;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: inherit;
+      line-height: inherit;
+      margin: 0;
+    }
+    h1,
+    h2,
+    p,
+    pre {
+      margin: 0;
+    }
+    *,
+    ::before,
+    ::after {
+      box-sizing: border-box;
+      border-width: 0;
+      border-style: solid;
+      border-color: currentColor;
+    }
+    h1,
+    h2 {
+      font-size: inherit;
+      font-weight: inherit;
+    }
+    a {
+      color: inherit;
+      text-decoration: inherit;
+    }
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      &apos;Liberation Mono&apos;, &apos;Courier New&apos;, monospace;
+    }
+    svg {
+      display: block;
+      vertical-align: middle;
+      shape-rendering: auto;
+      text-rendering: optimizeLegibility;
+    }
+    pre {
+      background-color: rgba(55, 65, 81, 1);
+      border-radius: 0.25rem;
+      color: rgba(229, 231, 235, 1);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      &apos;Liberation Mono&apos;, &apos;Courier New&apos;, monospace;
+      overflow: auto;
+      padding: 0.5rem 0.75rem;
+    }
+    .shadow {
+      box-shadow: 0 0 #0000, 0 0 #0000, 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+      0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+    .rounded {
+      border-radius: 1.5rem;
+    }
+    .wrapper {
+      width: 100%;
+    }
+    .container {
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 768px;
+      padding-bottom: 3rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+      color: rgba(55, 65, 81, 1);
+      width: 100%;
+    }
+    #welcome {
+      margin-top: 2.5rem;
+    }
+    #welcome h1 {
+      font-size: 3rem;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      line-height: 1;
+    }
+    #welcome span {
+      display: block;
+      font-size: 1.875rem;
+      font-weight: 300;
+      line-height: 2.25rem;
+      margin-bottom: 0.5rem;
+    }
+    #hero {
+      align-items: center;
+      background-color: hsla(214, 62%, 21%, 1);
+      border: none;
+      box-sizing: border-box;
+      color: rgba(55, 65, 81, 1);
+      display: grid;
+      grid-template-columns: 1fr;
+      margin-top: 3.5rem;
+    }
+    #hero .text-container {
+      color: rgba(255, 255, 255, 1);
+      padding: 3rem 2rem;
+    }
+    #hero .text-container h2 {
+      font-size: 1.5rem;
+      line-height: 2rem;
+      position: relative;
+    }
+    #hero .text-container h2 svg {
+      color: hsla(162, 47%, 50%, 1);
+      height: 2rem;
+      left: -0.25rem;
+      position: absolute;
+      top: 0;
+      width: 2rem;
+    }
+    #hero .text-container h2 span {
+      margin-left: 2.5rem;
+    }
+    #hero .text-container a {
+      background-color: rgba(255, 255, 255, 1);
+      border-radius: 0.75rem;
+      color: rgba(55, 65, 81, 1);
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 1rem 2rem;
+      text-decoration: inherit;
+    }
+    #hero .logo-container {
+      display: none;
+      justify-content: center;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+    #hero .logo-container svg {
+      color: rgba(255, 255, 255, 1);
+      width: 66.666667%;
+    }
+    #middle-content {
+      align-items: flex-start;
+      display: grid;
+      grid-template-columns: 1fr;
+      margin-top: 3.5rem;
+    }
+    #middle-content #middle-content-container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    #learning-materials {
+      padding: 2.5rem 2rem;
+    }
+    #learning-materials h2 {
+      font-weight: 500;
+      font-size: 1.25rem;
+      letter-spacing: -0.025em;
+      line-height: 1.75rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    .list-item-link {
+      align-items: center;
+      border-radius: 0.75rem;
+      display: flex;
+      margin-top: 1rem;
+      padding: 1rem;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+      width: 100%;
+    }
+    .list-item-link svg:first-child {
+      margin-right: 1rem;
+      height: 1.5rem;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+      width: 1.5rem;
+    }
+    .list-item-link &gt; span {
+      flex-grow: 1;
+      font-weight: 400;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .list-item-link &gt; span &gt; span {
+      color: rgba(107, 114, 128, 1);
+      display: block;
+      flex-grow: 1;
+      font-size: 0.75rem;
+      font-weight: 300;
+      line-height: 1rem;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .list-item-link svg:last-child {
+      height: 1rem;
+      transition-property: all;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+      width: 1rem;
+    }
+    .list-item-link:hover {
+      color: rgba(255, 255, 255, 1);
+      background-color: hsla(162, 55%, 33%, 1);
+    }
+    .list-item-link:hover &gt; span {}
+    .list-item-link:hover &gt; span &gt; span {
+      color: rgba(243, 244, 246, 1);
+    }
+    .list-item-link:hover svg:last-child {
+      transform: translateX(0.25rem);
+    }
+    #other-links {}
+    .button-pill {
+      padding: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      transition-duration: 300ms;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      align-items: center;
+      display: flex;
+    }
+    .button-pill svg {
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+      flex-shrink: 0;
+      width: 3rem;
+    }
+    .button-pill &gt; span {
+      letter-spacing: -0.025em;
+      font-weight: 400;
+      font-size: 1.125rem;
+      line-height: 1.75rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    .button-pill span span {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 300;
+      line-height: 1.25rem;
+    }
+    .button-pill:hover svg,
+    .button-pill:hover {
+      color: rgba(255, 255, 255, 1) !important;
+    }
+    #nx-console:hover {
+      background-color: rgba(0, 122, 204, 1);
+    }
+    #nx-console svg {
+      color: rgba(0, 122, 204, 1);
+    }
+    #nx-console-jetbrains {
+      margin-top: 2rem;
+    }
+    #nx-console-jetbrains:hover {
+      background-color: rgba(255, 49, 140, 1);
+    }
+    #nx-console-jetbrains svg {
+      color: rgba(255, 49, 140, 1);
+    }
+    #nx-repo:hover {
+      background-color: rgba(24, 23, 23, 1);
+    }
+    #nx-repo svg {
+      color: rgba(24, 23, 23, 1);
+    }
+    #nx-cloud {
+      margin-bottom: 2rem;
+      margin-top: 2rem;
+      padding: 2.5rem 2rem;
+    }
+    #nx-cloud &gt; div {
+      align-items: center;
+      display: flex;
+    }
+    #nx-cloud &gt; div svg {
+      border-radius: 0.375rem;
+      flex-shrink: 0;
+      width: 3rem;
+    }
+    #nx-cloud &gt; div h2 {
+      font-size: 1.125rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.75rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    #nx-cloud &gt; div h2 span {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 300;
+      line-height: 1.25rem;
+    }
+    #nx-cloud p {
+      font-size: 1rem;
+      line-height: 1.5rem;
+      margin-top: 1rem;
+    }
+    #nx-cloud pre {
+      margin-top: 1rem;
+    }
+    #nx-cloud a {
+      color: rgba(107, 114, 128, 1);
+      display: block;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      margin-top: 1.5rem;
+      text-align: right;
+    }
+    #nx-cloud a:hover {
+      text-decoration: underline;
+    }
+    #commands {
+      padding: 2.5rem 2rem;
+      margin-top: 3.5rem;
+    }
+    #commands h2 {
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.75rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    #commands p {
+      font-size: 1rem;
+      font-weight: 300;
+      line-height: 1.5rem;
+      margin-top: 1rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    details {
+      align-items: center;
+      display: flex;
+      margin-top: 1rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+      width: 100%;
+    }
+    details pre &gt; span {
+      color: rgba(181, 181, 181, 1);
+      display: block;
+    }
+    summary {
+      border-radius: 0.5rem;
+      display: flex;
+      font-weight: 400;
+      padding: 0.5rem;
+      cursor: pointer;
+      transition-property: background-color, border-color, color, fill, stroke,
+      opacity, box-shadow, transform, filter, backdrop-filter,
+      -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+    }
+    summary:hover {
+      background-color: rgba(243, 244, 246, 1);
+    }
+    summary svg {
+      height: 1.5rem;
+      margin-right: 1rem;
+      width: 1.5rem;
+    }
+    #love {
+      color: rgba(107, 114, 128, 1);
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      margin-top: 3.5rem;
+      opacity: 0.6;
+      text-align: center;
+    }
+    #love svg {
+      color: rgba(252, 165, 165, 1);
+      width: 1.25rem;
+      height: 1.25rem;
+      display: inline;
+      margin-top: -0.25rem;
+    }
+    @media screen and (min-width: 768px) {
+      #hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      #hero .logo-container {
+        display: flex;
+      }
+      #middle-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4rem;
+      }
+    }
+          `,
+        }}
+      /&gt;
+      &lt;div className=&quot;wrapper&quot;&gt;
+        &lt;div className=&quot;container&quot;&gt;
+          &lt;div id=&quot;welcome&quot;&gt;
+            &lt;h1&gt;
+              &lt;span&gt; Hello there, &lt;/span&gt;
+              Welcome {title} 👋
+            &lt;/h1&gt;
+          &lt;/div&gt;
+          &lt;div id=&quot;hero&quot; className=&quot;rounded&quot;&gt;
+            &lt;div className=&quot;text-container&quot;&gt;
+              &lt;h2&gt;
+                &lt;svg
+                  fill=&quot;none&quot;
+                  stroke=&quot;currentColor&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path
+                    strokeLinecap=&quot;round&quot;
+                    strokeLinejoin=&quot;round&quot;
+                    strokeWidth=&quot;2&quot;
+                    d=&quot;M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                &lt;span&gt;You&amp;apos;re up and running&lt;/span&gt;
+              &lt;/h2&gt;
+              &lt;a href=&quot;#commands&quot;&gt; What&amp;apos;s next? &lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div className=&quot;logo-container&quot;&gt;
+              &lt;svg
+                fill=&quot;currentColor&quot;
+                role=&quot;img&quot;
+                viewBox=&quot;0 0 24 24&quot;
+                xmlns=&quot;http://www.w3.org/2000/svg&quot;
+              &gt;
+                &lt;path d=&quot;M11.987 14.138l-3.132 4.923-5.193-8.427-.012 8.822H0V4.544h3.691l5.247 8.833.005-3.998 3.044 4.759zm.601-5.761c.024-.048 0-3.784.008-3.833h-3.65c.002.059-.005 3.776-.003 3.833h3.645zm5.634 4.134a2.061 2.061 0 0 0-1.969 1.336 1.963 1.963 0 0 1 2.343-.739c.396.161.917.422 1.33.283a2.1 2.1 0 0 0-1.704-.88zm3.39 1.061c-.375-.13-.8-.277-1.109-.681-.06-.08-.116-.17-.176-.265a2.143 2.143 0 0 0-.533-.642c-.294-.216-.68-.322-1.18-.322a2.482 2.482 0 0 0-2.294 1.536 2.325 2.325 0 0 1 4.002.388.75.75 0 0 0 .836.334c.493-.105.46.36 1.203.518v-.133c-.003-.446-.246-.55-.75-.733zm2.024 1.266a.723.723 0 0 0 .347-.638c-.01-2.957-2.41-5.487-5.37-5.487a5.364 5.364 0 0 0-4.487 2.418c-.01-.026-1.522-2.39-1.538-2.418H8.943l3.463 5.423-3.379 5.32h3.54l1.54-2.366 1.568 2.366h3.541l-3.21-5.052a.7.7 0 0 1-.084-.32 2.69 2.69 0 0 1 2.69-2.691h.001c1.488 0 1.736.89 2.057 1.308.634.826 1.9.464 1.9 1.541a.707.707 0 0 0 1.066.596zm.35.133c-.173.372-.56.338-.755.639-.176.271.114.412.114.412s.337.156.538-.311c.104-.231.14-.488.103-.74z&quot; /&gt;
+              &lt;/svg&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div id=&quot;middle-content&quot;&gt;
+            &lt;div id=&quot;middle-content-container&quot;&gt;
+              &lt;div id=&quot;learning-materials&quot; className=&quot;rounded shadow&quot;&gt;
+                &lt;h2&gt;Learning materials&lt;/h2&gt;
+                &lt;a
+                  href=&quot;https://nx.dev/getting-started/intro?utm_source=nx-project&quot;
+                  target=&quot;_blank&quot;
+                  rel=&quot;noreferrer&quot;
+                  className=&quot;list-item-link&quot;
+                &gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;span&gt;
+                    Documentation
+                    &lt;span&gt; Everything is in there &lt;/span&gt;
+                  &lt;/span&gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M9 5l7 7-7 7&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                &lt;/a&gt;
+                &lt;a
+                  href=&quot;https://nx.dev/blog/?utm_source=nx-project&quot;
+                  target=&quot;_blank&quot;
+                  rel=&quot;noreferrer&quot;
+                  className=&quot;list-item-link&quot;
+                &gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;span&gt;
+                    Blog
+                    &lt;span&gt; Changelog, features &amp; events &lt;/span&gt;
+                  &lt;/span&gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M9 5l7 7-7 7&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                &lt;/a&gt;
+                &lt;a
+                  href=&quot;https://www.youtube.com/@NxDevtools/videos?utm_source=nx-project&amp;sub_confirmation=1&quot;
+                  target=&quot;_blank&quot;
+                  rel=&quot;noreferrer&quot;
+                  className=&quot;list-item-link&quot;
+                &gt;
+                  &lt;svg
+                    role=&quot;img&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    fill=&quot;currentColor&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;title&gt;YouTube&lt;/title&gt;
+                    &lt;path d=&quot;M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z&quot; /&gt;
+                  &lt;/svg&gt;
+                  &lt;span&gt;
+                    YouTube channel
+                    &lt;span&gt; Nx Show, talks &amp; tutorials &lt;/span&gt;
+                  &lt;/span&gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M9 5l7 7-7 7&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                &lt;/a&gt;
+                &lt;a
+                  href=&quot;https://nx.dev/react-tutorial/1-code-generation?utm_source=nx-project&quot;
+                  target=&quot;_blank&quot;
+                  rel=&quot;noreferrer&quot;
+                  className=&quot;list-item-link&quot;
+                &gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;span&gt;
+                    Interactive tutorials
+                    &lt;span&gt; Create an app, step-by-step &lt;/span&gt;
+                  &lt;/span&gt;
+                  &lt;svg
+                    fill=&quot;none&quot;
+                    stroke=&quot;currentColor&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                  &gt;
+                    &lt;path
+                      strokeLinecap=&quot;round&quot;
+                      strokeLinejoin=&quot;round&quot;
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M9 5l7 7-7 7&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                &lt;/a&gt;
+              &lt;/div&gt;
+              &lt;a
+                id=&quot;nx-repo&quot;
+                className=&quot;button-pill rounded shadow&quot;
+                href=&quot;https://github.com/nrwl/nx?utm_source=nx-project&quot;
+                target=&quot;_blank&quot;
+                rel=&quot;noreferrer&quot;
+              &gt;
+                &lt;svg
+                  fill=&quot;currentColor&quot;
+                  role=&quot;img&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path d=&quot;M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12&quot; /&gt;
+                &lt;/svg&gt;
+                &lt;span&gt;
+                  Nx is open source
+                  &lt;span&gt; Love Nx? Give us a star! &lt;/span&gt;
+                &lt;/span&gt;
+              &lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div id=&quot;other-links&quot;&gt;
+              &lt;a
+                id=&quot;nx-console&quot;
+                className=&quot;button-pill rounded shadow&quot;
+                href=&quot;https://marketplace.visualstudio.com/items?itemName=nrwl.angular-console&amp;utm_source=nx-project&quot;
+                target=&quot;_blank&quot;
+                rel=&quot;noreferrer&quot;
+              &gt;
+                &lt;svg
+                  fill=&quot;currentColor&quot;
+                  role=&quot;img&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;title&gt;Visual Studio Code&lt;/title&gt;
+                  &lt;path d=&quot;M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z&quot; /&gt;
+                &lt;/svg&gt;
+                &lt;span&gt;
+                  Install Nx Console for VSCode
+                  &lt;span&gt;The official VSCode extension for Nx.&lt;/span&gt;
+                &lt;/span&gt;
+              &lt;/a&gt;
+              &lt;a
+                id=&quot;nx-console-jetbrains&quot;
+                className=&quot;button-pill rounded shadow&quot;
+                href=&quot;https://plugins.jetbrains.com/plugin/21060-nx-console&quot;
+                target=&quot;_blank&quot;
+                rel=&quot;noreferrer&quot;
+              &gt;
+                &lt;svg
+                  height=&quot;48&quot;
+                  width=&quot;48&quot;
+                  viewBox=&quot;20 20 60 60&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path d=&quot;m22.5 22.5h60v60h-60z&quot; /&gt;
+                  &lt;g fill=&quot;#fff&quot;&gt;
+                    &lt;path d=&quot;m29.03 71.25h22.5v3.75h-22.5z&quot; /&gt;
+                    &lt;path d=&quot;m28.09 38 1.67-1.58a1.88 1.88 0 0 0 1.47.87c.64 0 1.06-.44 1.06-1.31v-5.98h2.58v6a3.48 3.48 0 0 1 -.87 2.6 3.56 3.56 0 0 1 -2.57.95 3.84 3.84 0 0 1 -3.34-1.55z&quot; /&gt;
+                    &lt;path d=&quot;m36 30h7.53v2.19h-5v1.44h4.49v2h-4.42v1.49h5v2.21h-7.6z&quot; /&gt;
+                    &lt;path d=&quot;m47.23 32.29h-2.8v-2.29h8.21v2.27h-2.81v7.1h-2.6z&quot; /&gt;
+                    &lt;path d=&quot;m29.13 43.08h4.42a3.53 3.53 0 0 1 2.55.83 2.09 2.09 0 0 1 .6 1.53 2.16 2.16 0 0 1 -1.44 2.09 2.27 2.27 0 0 1 1.86 2.29c0 1.61-1.31 2.59-3.55 2.59h-4.44zm5 2.89c0-.52-.42-.8-1.18-.8h-1.29v1.64h1.24c.79 0 1.25-.26 1.25-.81zm-.9 2.66h-1.57v1.73h1.62c.8 0 1.24-.31 1.24-.86 0-.5-.4-.87-1.27-.87z&quot; /&gt;
+                    &lt;path d=&quot;m38 43.08h4.1a4.19 4.19 0 0 1 3 1 2.93 2.93 0 0 1 .9 2.19 3 3 0 0 1 -1.93 2.89l2.24 3.27h-3l-1.88-2.84h-.87v2.84h-2.56zm4 4.5c.87 0 1.39-.43 1.39-1.11 0-.75-.54-1.12-1.4-1.12h-1.44v2.26z&quot; /&gt;
+                    &lt;path d=&quot;m49.59 43h2.5l4 9.44h-2.79l-.67-1.69h-3.63l-.67 1.69h-2.71zm2.27 5.73-1-2.65-1.06 2.65z&quot; /&gt;
+                    &lt;path d=&quot;m56.46 43.05h2.6v9.37h-2.6z&quot; /&gt;
+                    &lt;path d=&quot;m60.06 43.05h2.42l3.37 5v-5h2.57v9.37h-2.26l-3.53-5.14v5.14h-2.57z&quot; /&gt;
+                    &lt;path d=&quot;m68.86 51 1.45-1.73a4.84 4.84 0 0 0 3 1.13c.71 0 1.08-.24 1.08-.65 0-.4-.31-.6-1.59-.91-2-.46-3.53-1-3.53-2.93 0-1.74 1.37-3 3.62-3a5.89 5.89 0 0 1 3.86 1.25l-1.26 1.84a4.63 4.63 0 0 0 -2.62-.92c-.63 0-.94.25-.94.6 0 .42.32.61 1.63.91 2.14.46 3.44 1.16 3.44 2.91 0 1.91-1.51 3-3.79 3a6.58 6.58 0 0 1 -4.35-1.5z&quot; /&gt;
+                  &lt;/g&gt;
+                &lt;/svg&gt;
+                &lt;span&gt;
+                  Install Nx Console for JetBrains
+                  &lt;span&gt;
+                    Available for WebStorm, Intellij IDEA Ultimate and more!
+                  &lt;/span&gt;
+                &lt;/span&gt;
+              &lt;/a&gt;
+              &lt;div id=&quot;nx-cloud&quot; className=&quot;rounded shadow&quot;&gt;
+                &lt;div&gt;
+                  &lt;svg
+                    id=&quot;nx-cloud-logo&quot;
+                    role=&quot;img&quot;
+                    xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                    stroke=&quot;currentColor&quot;
+                    fill=&quot;transparent&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                  &gt;
+                    &lt;path
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M23 3.75V6.5c-3.036 0-5.5 2.464-5.5 5.5s-2.464 5.5-5.5 5.5-5.5 2.464-5.5 5.5H3.75C2.232 23 1 21.768 1 20.25V3.75C1 2.232 2.232 1 3.75 1h16.5C21.768 1 23 2.232 23 3.75Z&quot;
+                    /&gt;
+                    &lt;path
+                      strokeWidth=&quot;2&quot;
+                      d=&quot;M23 6v14.1667C23 21.7307 21.7307 23 20.1667 23H6c0-3.128 2.53867-5.6667 5.6667-5.6667 3.128 0 5.6666-2.5386 5.6666-5.6666C17.3333 8.53867 19.872 6 23 6Z&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;h2&gt;
+                    Nx Cloud
+                    &lt;span&gt;Enable faster CI &amp; better DX&lt;/span&gt;
+                  &lt;/h2&gt;
+                &lt;/div&gt;
+                &lt;p&gt;
+                  You can activate distributed tasks executions and caching by
+                  running:
+                &lt;/p&gt;
+                &lt;pre&gt;nx connect&lt;/pre&gt;
+                &lt;a
+                  href=&quot;https://nx.dev/nx-cloud?utm_source=nx-project&quot;
+                  target=&quot;_blank&quot;
+                  rel=&quot;noreferrer&quot;
+                &gt;
+                  {&apos; &apos;}
+                  What is Nx Cloud?{&apos; &apos;}
+                &lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div id=&quot;commands&quot; className=&quot;rounded shadow&quot;&gt;
+            &lt;h2&gt;Next steps&lt;/h2&gt;
+            &lt;p&gt;Here are some things you can do with Nx:&lt;/p&gt;
+            &lt;details&gt;
+              &lt;summary&gt;
+                &lt;svg
+                  fill=&quot;none&quot;
+                  stroke=&quot;currentColor&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path
+                    strokeLinecap=&quot;round&quot;
+                    strokeLinejoin=&quot;round&quot;
+                    strokeWidth=&quot;2&quot;
+                    d=&quot;M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                Build, test and lint your app
+              &lt;/summary&gt;
+              &lt;pre&gt;
+                &lt;span&gt;# Build&lt;/span&gt;
+                nx build {title}
+                &lt;span&gt;# Test&lt;/span&gt;
+                nx test {title}
+                &lt;span&gt;# Lint&lt;/span&gt;
+                nx lint {title}
+                &lt;span&gt;# Run them together!&lt;/span&gt;
+                nx run-many -p {title} -t build test lint
+              &lt;/pre&gt;
+            &lt;/details&gt;
+            &lt;details&gt;
+              &lt;summary&gt;
+                &lt;svg
+                  fill=&quot;none&quot;
+                  stroke=&quot;currentColor&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path
+                    strokeLinecap=&quot;round&quot;
+                    strokeLinejoin=&quot;round&quot;
+                    strokeWidth=&quot;2&quot;
+                    d=&quot;M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                View project details
+              &lt;/summary&gt;
+              &lt;pre&gt;nx show project {title}&lt;/pre&gt;
+            &lt;/details&gt;
+            &lt;details&gt;
+              &lt;summary&gt;
+                &lt;svg
+                  fill=&quot;none&quot;
+                  stroke=&quot;currentColor&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path
+                    strokeLinecap=&quot;round&quot;
+                    strokeLinejoin=&quot;round&quot;
+                    strokeWidth=&quot;2&quot;
+                    d=&quot;M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                View interactive project graph
+              &lt;/summary&gt;
+              &lt;pre&gt;nx graph&lt;/pre&gt;
+            &lt;/details&gt;
+            &lt;details&gt;
+              &lt;summary&gt;
+                &lt;svg
+                  fill=&quot;none&quot;
+                  stroke=&quot;currentColor&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                  xmlns=&quot;http://www.w3.org/2000/svg&quot;
+                &gt;
+                  &lt;path
+                    strokeLinecap=&quot;round&quot;
+                    strokeLinejoin=&quot;round&quot;
+                    strokeWidth=&quot;2&quot;
+                    d=&quot;M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                Add UI library
+              &lt;/summary&gt;
+              &lt;pre&gt;
+                &lt;span&gt;# Generate UI lib&lt;/span&gt;
+                nx g @nx/react:lib ui
+                &lt;span&gt;# Add a component&lt;/span&gt;
+                nx g @nx/react:component ui/src/lib/button
+              &lt;/pre&gt;
+            &lt;/details&gt;
+          &lt;/div&gt;
+          &lt;p id=&quot;love&quot;&gt;
+            Carefully crafted with
+            &lt;svg
+              fill=&quot;currentColor&quot;
+              stroke=&quot;none&quot;
+              viewBox=&quot;0 0 24 24&quot;
+              xmlns=&quot;http://www.w3.org/2000/svg&quot;
+            &gt;
+              &lt;path
+                strokeLinecap=&quot;round&quot;
+                strokeLinejoin=&quot;round&quot;
+                strokeWidth=&quot;2&quot;
+                d=&quot;M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z&quot;
+              /&gt;
+            &lt;/svg&gt;
+          &lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/&gt;
+  );
+}
+export default NxWelcome;</file><file path="apps/frontend/src/assets/.gitkeep"></file><file path="apps/frontend/src/main.tsx">import { StrictMode } from &apos;react&apos;;
+import { BrowserRouter } from &apos;react-router-dom&apos;;
+import * as ReactDOM from &apos;react-dom/client&apos;;
+import App from &apos;./app/app&apos;;
+const root = ReactDOM.createRoot(
+  document.getElementById(&apos;root&apos;) as HTMLElement,
+);
+root.render(
+  &lt;StrictMode&gt;
+    &lt;BrowserRouter&gt;
+      &lt;App /&gt;
+    &lt;/BrowserRouter&gt;
+  &lt;/StrictMode&gt;,
+);</file><file path="apps/frontend/src/styles.css"></file><file path="apps/frontend/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;types&quot;: [
+      &quot;node&quot;,
+      &quot;@nx/react/typings/cssmodule.d.ts&quot;,
+      &quot;@nx/react/typings/image.d.ts&quot;,
+      &quot;vite/client&quot;
+    ]
+  },
+  &quot;exclude&quot;: [
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.tsx&quot;,
+    &quot;src/**/*.test.tsx&quot;,
+    &quot;src/**/*.spec.js&quot;,
+    &quot;src/**/*.test.js&quot;,
+    &quot;src/**/*.spec.jsx&quot;,
+    &quot;src/**/*.test.jsx&quot;,
+    &quot;vite.config.ts&quot;,
+    &quot;vite.config.mts&quot;,
+    &quot;vitest.config.ts&quot;,
+    &quot;vitest.config.mts&quot;
+  ],
+  &quot;include&quot;: [&quot;src/**/*.js&quot;, &quot;src/**/*.jsx&quot;, &quot;src/**/*.ts&quot;, &quot;src/**/*.tsx&quot;]
+}</file><file path="apps/frontend/tsconfig.json">{
+  &quot;compilerOptions&quot;: {
+    &quot;jsx&quot;: &quot;react-jsx&quot;,
+    &quot;allowJs&quot;: false,
+    &quot;esModuleInterop&quot;: false,
+    &quot;allowSyntheticDefaultImports&quot;: true,
+    &quot;strict&quot;: true,
+    &quot;types&quot;: [&quot;vite/client&quot;, &quot;vitest&quot;]
+  },
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;
+}</file><file path="apps/frontend/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;types&quot;: [
+      &quot;vitest/globals&quot;,
+      &quot;vitest/importMeta&quot;,
+      &quot;vite/client&quot;,
+      &quot;node&quot;,
+      &quot;vitest&quot;,
+      &quot;@nx/react/typings/cssmodule.d.ts&quot;,
+      &quot;@nx/react/typings/image.d.ts&quot;
+    ]
+  },
+  &quot;include&quot;: [
+    &quot;vite.config.ts&quot;,
+    &quot;vite.config.mts&quot;,
+    &quot;vitest.config.ts&quot;,
+    &quot;vitest.config.mts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.tsx&quot;,
+    &quot;src/**/*.spec.tsx&quot;,
+    &quot;src/**/*.test.js&quot;,
+    &quot;src/**/*.spec.js&quot;,
+    &quot;src/**/*.test.jsx&quot;,
+    &quot;src/**/*.spec.jsx&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/frontend/vite.config.mts">/// &lt;reference types=&apos;vitest&apos; /&gt;
+import { defineConfig } from &apos;vite&apos;;
+import react from &apos;@vitejs/plugin-react&apos;;
+import { nxViteTsPaths } from &apos;@nx/vite/plugins/nx-tsconfig-paths.plugin&apos;;
+import { nxCopyAssetsPlugin } from &apos;@nx/vite/plugins/nx-copy-assets.plugin&apos;;
+
+export default defineConfig(() =&gt; ({
+  root: import.meta.dirname,
+  cacheDir: &apos;../../node_modules/.vite/apps/frontend&apos;,
+  server: {
+    port: 4200,
+    host: &apos;localhost&apos;,
+  },
+  preview: {
+    port: 4200,
+    host: &apos;localhost&apos;,
+  },
+  plugins: [react(), nxViteTsPaths(), nxCopyAssetsPlugin([&apos;*.md&apos;])],
+  // Uncomment this if you are using workers.
+  // worker: {
+  //   plugins: () =&gt; [ nxViteTsPaths() ],
+  // },
+  build: {
+    outDir: &apos;../../dist/apps/frontend&apos;,
+    emptyOutDir: true,
+    reportCompressedSize: true,
+    commonjsOptions: {
+      transformMixedEsModules: true,
+    },
+  },
+  test: {
+    name: &apos;frontend&apos;,
+    watch: false,
+    globals: true,
+    environment: &apos;jsdom&apos;,
+    include: [&apos;{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}&apos;],
+    reporters: [&apos;default&apos;],
+    coverage: {
+      reportsDirectory: &apos;../../coverage/apps/frontend&apos;,
+      provider: &apos;v8&apos; as const,
+    },
+  },
+}));</file><file path="apps/notification-service-e2e/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/notification-service-e2e/jest.config.cts">export default {
+  displayName: &apos;notification-service-e2e&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  globalSetup: &apos;&lt;rootDir&gt;/src/support/global-setup.ts&apos;,
+  globalTeardown: &apos;&lt;rootDir&gt;/src/support/global-teardown.ts&apos;,
+  setupFiles: [&apos;&lt;rootDir&gt;/src/support/test-setup.ts&apos;],
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [
+      &apos;ts-jest&apos;,
+      {
+        tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos;,
+      },
+    ],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/notification-service-e2e&apos;,
+};</file><file path="apps/notification-service-e2e/project.json">{
+  &quot;name&quot;: &quot;notification-service-e2e&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;implicitDependencies&quot;: [&quot;notification-service&quot;],
+  &quot;targets&quot;: {
+    &quot;e2e&quot;: {
+      &quot;executor&quot;: &quot;@nx/jest:jest&quot;,
+      &quot;outputs&quot;: [&quot;{workspaceRoot}/coverage/{e2eProjectRoot}&quot;],
+      &quot;options&quot;: {
+        &quot;jestConfig&quot;: &quot;apps/notification-service-e2e/jest.config.cts&quot;,
+        &quot;passWithNoTests&quot;: true
+      },
+      &quot;dependsOn&quot;: [&quot;notification-service:build&quot;, &quot;notification-service:serve&quot;]
+    }
+  }
+}</file><file path="apps/notification-service-e2e/src/notification-service/notification-service.spec.ts">import axios from &apos;axios&apos;;
+describe(&apos;GET /api&apos;, () =&gt; {
+  it(&apos;should return a message&apos;, async () =&gt; {
+    const res = await axios.get(`/api`);
+    expect(res.status).toBe(200);
+    expect(res.data).toEqual({ message: &apos;Hello API&apos; });
+  });
+});</file><file path="apps/notification-service-e2e/src/support/global-setup.ts">import { waitForPortOpen } from &apos;@nx/node/utils&apos;;
+var __TEARDOWN_MESSAGE__: string;
+module.exports = async function () {
+  console.log(&apos;\nSetting up...\n&apos;);
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await waitForPortOpen(port, { host });
+  globalThis.__TEARDOWN_MESSAGE__ = &apos;\nTearing down...\n&apos;;
+};</file><file path="apps/notification-service-e2e/src/support/global-teardown.ts">import { killPort } from &apos;@nx/node/utils&apos;;
+module.exports = async function () {
+  const port = process.env.PORT ? Number(process.env.PORT) : 3000;
+  await killPort(port);
+  console.log(globalThis.__TEARDOWN_MESSAGE__);
+};</file><file path="apps/notification-service-e2e/src/support/test-setup.ts">import axios from &apos;axios&apos;;
+module.exports = async function () {
+  const host = process.env.HOST ?? &apos;localhost&apos;;
+  const port = process.env.PORT ?? &apos;3000&apos;;
+  axios.defaults.baseURL = `http://${host}:${port}`;
+};</file><file path="apps/notification-service-e2e/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/notification-service-e2e/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;jest.config.ts&quot;, &quot;src/**/*.ts&quot;]
+}</file><file path="apps/notification-service/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [...baseConfig];</file><file path="apps/notification-service/jest.config.cts">module.exports = {
+  displayName: &apos;notification-service&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  testEnvironment: &apos;node&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;ts-jest&apos;, { tsconfig: &apos;&lt;rootDir&gt;/tsconfig.spec.json&apos; }],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  coverageDirectory: &apos;../../coverage/apps/notification-service&apos;,
+};</file><file path="apps/notification-service/project.json">{
+  &quot;name&quot;: &quot;notification-service&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;apps/notification-service/src&quot;,
+  &quot;projectType&quot;: &quot;application&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;command&quot;: &quot;webpack-cli build&quot;,
+        &quot;args&quot;: [&quot;--node-env=production&quot;],
+        &quot;cwd&quot;: &quot;apps/notification-service&quot;
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;args&quot;: [&quot;--node-env=development&quot;]
+        }
+      }
+    },
+    &quot;prune-lockfile&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:prune-lockfile&quot;,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/notification-service/package.json&quot;,
+        &quot;{workspaceRoot}/dist/apps/notification-service/package-lock.json&quot;
+      ],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;copy-workspace-modules&quot;: {
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;cache&quot;: true,
+      &quot;outputs&quot;: [
+        &quot;{workspaceRoot}/dist/apps/notification-service/workspace_modules&quot;
+      ],
+      &quot;executor&quot;: &quot;@nx/js:copy-workspace-modules&quot;,
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;build&quot;
+      }
+    },
+    &quot;prune&quot;: {
+      &quot;dependsOn&quot;: [&quot;prune-lockfile&quot;, &quot;copy-workspace-modules&quot;],
+      &quot;executor&quot;: &quot;nx:noop&quot;
+    },
+    &quot;serve&quot;: {
+      &quot;continuous&quot;: true,
+      &quot;executor&quot;: &quot;@nx/js:node&quot;,
+      &quot;defaultConfiguration&quot;: &quot;development&quot;,
+      &quot;dependsOn&quot;: [&quot;build&quot;],
+      &quot;options&quot;: {
+        &quot;buildTarget&quot;: &quot;notification-service:build&quot;,
+        &quot;runBuildTargetDependencies&quot;: false
+      },
+      &quot;configurations&quot;: {
+        &quot;development&quot;: {
+          &quot;buildTarget&quot;: &quot;notification-service:build:development&quot;
+        },
+        &quot;production&quot;: {
+          &quot;buildTarget&quot;: &quot;notification-service:build:production&quot;
+        }
+      }
+    },
+    &quot;test&quot;: {
+      &quot;options&quot;: {
+        &quot;passWithNoTests&quot;: true
+      }
+    }
+  }
+}</file><file path="apps/notification-service/src/app/app.controller.spec.ts">import { Test, TestingModule } from &apos;@nestjs/testing&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppController&apos;, () =&gt; {
+  let app: TestingModule;
+  beforeAll(async () =&gt; {
+    app = await Test.createTestingModule({
+      controllers: [AppController],
+      providers: [AppService],
+    }).compile();
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      const appController = app.get&lt;AppController&gt;(AppController);
+      expect(appController.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/notification-service/src/app/app.controller.ts">import { Controller, Get } from &apos;@nestjs/common&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Controller()
+export class AppController {
+  constructor(private readonly appService: AppService) {}
+  @Get()
+  getData() {
+    return this.appService.getData();
+  }
+}</file><file path="apps/notification-service/src/app/app.module.ts">import { Module } from &apos;@nestjs/common&apos;;
+import { AppController } from &apos;./app.controller&apos;;
+import { AppService } from &apos;./app.service&apos;;
+@Module({
+  imports: [],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}</file><file path="apps/notification-service/src/app/app.service.spec.ts">import { Test } from &apos;@nestjs/testing&apos;;
+import { AppService } from &apos;./app.service&apos;;
+describe(&apos;AppService&apos;, () =&gt; {
+  let service: AppService;
+  beforeAll(async () =&gt; {
+    const app = await Test.createTestingModule({
+      providers: [AppService],
+    }).compile();
+    service = app.get&lt;AppService&gt;(AppService);
+  });
+  describe(&apos;getData&apos;, () =&gt; {
+    it(&apos;should return &quot;Hello API&quot;&apos;, () =&gt; {
+      expect(service.getData()).toEqual({ message: &apos;Hello API&apos; });
+    });
+  });
+});</file><file path="apps/notification-service/src/app/app.service.ts">import { Injectable } from &apos;@nestjs/common&apos;;
+@Injectable()
+export class AppService {
+  getData(): { message: string } {
+    return { message: &apos;Hello API&apos; };
+  }
+}</file><file path="apps/notification-service/src/assets/.gitkeep"></file><file path="apps/notification-service/src/main.ts">import { Logger } from &apos;@nestjs/common&apos;;
+import { NestFactory } from &apos;@nestjs/core&apos;;
+import { AppModule } from &apos;./app/app.module&apos;;
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const globalPrefix = &apos;api&apos;;
+  app.setGlobalPrefix(globalPrefix);
+  const port = process.env.PORT || 3000;
+  await app.listen(port);
+  Logger.log(
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+  );
+}
+bootstrap();</file><file path="apps/notification-service/tsconfig.app.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;types&quot;: [&quot;node&quot;],
+    &quot;experimentalDecorators&quot;: true,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;target&quot;: &quot;es2021&quot;,
+    &quot;moduleResolution&quot;: &quot;node&quot;
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="apps/notification-service/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.app.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ],
+  &quot;compilerOptions&quot;: {
+    &quot;esModuleInterop&quot;: true
+  }
+}</file><file path="apps/notification-service/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/notification-service/webpack.config.js">const { NxAppWebpackPlugin } = require(&apos;@nx/webpack/app-plugin&apos;);
+const { join } = require(&apos;path&apos;);
+module.exports = {
+  output: {
+    path: join(__dirname, &apos;../../dist/apps/notification-service&apos;),
+    clean: true,
+    ...(process.env.NODE_ENV !== &apos;production&apos; &amp;&amp; {
+      devtoolModuleFilenameTemplate: &apos;[absolute-resource-path]&apos;,
+    }),
+  },
+  plugins: [
+    new NxAppWebpackPlugin({
+      target: &apos;node&apos;,
+      compiler: &apos;tsc&apos;,
+      main: &apos;./src/main.ts&apos;,
+      tsConfig: &apos;./tsconfig.app.json&apos;,
+      assets: [&apos;./src/assets&apos;],
+      optimization: false,
+      outputHashing: &apos;none&apos;,
+      generatePackageJson: true,
+      sourceMap: true,
+    }),
+  ],
+};</file><file path="libs/common/.swcrc">{
+  &quot;jsc&quot;: {
+    &quot;target&quot;: &quot;es2017&quot;,
+    &quot;parser&quot;: {
+      &quot;syntax&quot;: &quot;typescript&quot;,
+      &quot;decorators&quot;: true,
+      &quot;dynamicImport&quot;: true
+    },
+    &quot;transform&quot;: {
+      &quot;decoratorMetadata&quot;: true,
+      &quot;legacyDecorator&quot;: true
+    },
+    &quot;keepClassNames&quot;: true,
+    &quot;externalHelpers&quot;: true,
+    &quot;loose&quot;: true
+  },
+  &quot;module&quot;: {
+    &quot;type&quot;: &quot;commonjs&quot;
+  },
+  &quot;sourceMaps&quot;: true,
+  &quot;exclude&quot;: [
+    &quot;jest.config.[ct]s&quot;,
+    &quot;.*\\.spec.tsx?$&quot;,
+    &quot;.*\\.test.tsx?$&quot;,
+    &quot;./src/jest-setup.ts$&quot;,
+    &quot;./**/jest-setup.ts$&quot;,
+    &quot;.*.js$&quot;
+  ]
+}</file><file path="libs/common/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [
+  ...baseConfig,
+  {
+    files: [&apos;**/*.json&apos;],
+    rules: {
+      &apos;@nx/dependency-checks&apos;: [
+        &apos;error&apos;,
+        {
+          ignoredFiles: [&apos;{projectRoot}/eslint.config.{js,cjs,mjs,ts,cts,mts}&apos;],
+        },
+      ],
+    },
+    languageOptions: {
+      parser: await import(&apos;jsonc-eslint-parser&apos;),
+    },
+  },
+];</file><file path="libs/common/jest.config.cts">/* eslint-disable */
+const { readFileSync } = require(&apos;fs&apos;);
+
+// Reading the SWC compilation config and remove the &quot;exclude&quot;
+// for the test files to be compiled by SWC
+const { exclude: _, ...swcJestConfig } = JSON.parse(
+  readFileSync(`${__dirname}/.swcrc`, &apos;utf-8&apos;),
+);
+
+// disable .swcrc look-up by SWC core because we&apos;re passing in swcJestConfig ourselves.
+// If we do not disable this, SWC Core will read .swcrc and won&apos;t transform our test files due to &quot;exclude&quot;
+if (swcJestConfig.swcrc === undefined) {
+  swcJestConfig.swcrc = false;
+}
+
+// Uncomment if using global setup/teardown files being transformed via swc
+// https://nx.dev/nx-api/jest/documents/overview#global-setupteardown-with-nx-libraries
+// jest needs EsModule Interop to find the default exported setup/teardown functions
+// swcJestConfig.module.noInterop = false;
+
+module.exports = {
+  displayName: &apos;common&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;@swc/jest&apos;, swcJestConfig],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  testEnvironment: &apos;node&apos;,
+  coverageDirectory: &apos;../../coverage/libs/common&apos;,
+};</file><file path="libs/common/package.json">{
+  &quot;name&quot;: &quot;@atomicflow/common&quot;,
+  &quot;version&quot;: &quot;0.0.1&quot;,
+  &quot;private&quot;: true,
+  &quot;type&quot;: &quot;commonjs&quot;,
+  &quot;main&quot;: &quot;./src/index.js&quot;,
+  &quot;types&quot;: &quot;./src/index.d.ts&quot;,
+  &quot;dependencies&quot;: {
+    &quot;@swc/helpers&quot;: &quot;~0.5.11&quot;
+  }
+}</file><file path="libs/common/project.json">{
+  &quot;name&quot;: &quot;common&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;libs/common/src&quot;,
+  &quot;projectType&quot;: &quot;library&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;@nx/js:swc&quot;,
+      &quot;outputs&quot;: [&quot;{options.outputPath}&quot;],
+      &quot;options&quot;: {
+        &quot;outputPath&quot;: &quot;dist/libs/common&quot;,
+        &quot;main&quot;: &quot;libs/common/src/index.ts&quot;,
+        &quot;tsConfig&quot;: &quot;libs/common/tsconfig.lib.json&quot;,
+        &quot;assets&quot;: [&quot;libs/common/*.md&quot;]
+      }
+    }
+  }
+}</file><file path="libs/common/README.md"># common
+
+This library was generated with [Nx](https://nx.dev).
+
+## Building
+
+Run `nx build common` to build the library.
+
+## Running unit tests
+
+Run `nx test common` to execute the unit tests via [Jest](https://jestjs.io).</file><file path="libs/common/src/dto/auth/index.ts">export * from &apos;./login.dto&apos;;
+export * from &apos;./register.dto&apos;;</file><file path="libs/common/src/dto/auth/login.dto.ts">import { createZodDto } from &apos;nestjs-zod&apos;;
+import { LoginSchema } from &apos;../../schemas/auth&apos;;
+export class LoginDto extends createZodDto(LoginSchema) {}</file><file path="libs/common/src/dto/auth/register.dto.ts">import { createZodDto } from &apos;nestjs-zod&apos;;
+import { RegisterSchema } from &apos;../../schemas/auth&apos;;
+export class RegisterDto extends createZodDto(RegisterSchema) {}</file><file path="libs/common/src/dto/expense"></file><file path="libs/common/src/lib/common.spec.ts">import { common } from &apos;./common&apos;;
+describe(&apos;common&apos;, () =&gt; {
+  it(&apos;should work&apos;, () =&gt; {
+    expect(common()).toEqual(&apos;common&apos;);
+  });
+});</file><file path="libs/common/src/lib/common.ts">export function common(): string {
+  return &apos;common&apos;;
+}</file><file path="libs/common/src/schemas/auth/index.ts">export * from &apos;./login.schema&apos;;
+export * from &apos;./register.schema&apos;;</file><file path="libs/common/src/schemas/auth/login.schema.ts">import { z } from &apos;zod&apos;;
+export const LoginSchema = z.object({
+  email: z.email().describe(&apos;admin@dompet.com&apos;),
+  password: z.string().describe(&apos;admin123&apos;),
+});
+export type LoginInput = z.infer&lt;typeof LoginSchema&gt;;</file><file path="libs/common/src/schemas/auth/register.schema.ts">import { z } from &apos;zod&apos;;
+export const RegisterSchema = z.object({
+  name: z.string().describe(&apos;John Doe&apos;),
+  email: z.email().describe(&apos;admin@dompet.com&apos;),
+  password: z.string().describe(&apos;admin123&apos;),
+});
+export type RegisterInput = z.infer&lt;typeof RegisterSchema&gt;;</file><file path="libs/common/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;forceConsistentCasingInFileNames&quot;: true,
+    &quot;strict&quot;: true,
+    &quot;importHelpers&quot;: true,
+    &quot;noImplicitOverride&quot;: true,
+    &quot;noImplicitReturns&quot;: true,
+    &quot;noFallthroughCasesInSwitch&quot;: true,
+    &quot;noPropertyAccessFromIndexSignature&quot;: true
+  },
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.lib.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ]
+}</file><file path="libs/common/tsconfig.lib.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;declaration&quot;: true,
+    &quot;types&quot;: [&quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="libs/common/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="libs/database/.swcrc">{
+  &quot;jsc&quot;: {
+    &quot;target&quot;: &quot;es2017&quot;,
+    &quot;parser&quot;: {
+      &quot;syntax&quot;: &quot;typescript&quot;,
+      &quot;decorators&quot;: true,
+      &quot;dynamicImport&quot;: true
+    },
+    &quot;transform&quot;: {
+      &quot;decoratorMetadata&quot;: true,
+      &quot;legacyDecorator&quot;: true
+    },
+    &quot;keepClassNames&quot;: true,
+    &quot;externalHelpers&quot;: true,
+    &quot;loose&quot;: true
+  },
+  &quot;module&quot;: {
+    &quot;type&quot;: &quot;commonjs&quot;
+  },
+  &quot;sourceMaps&quot;: true,
+  &quot;exclude&quot;: [
+    &quot;jest.config.[ct]s&quot;,
+    &quot;.*\\.spec.tsx?$&quot;,
+    &quot;.*\\.test.tsx?$&quot;,
+    &quot;./src/jest-setup.ts$&quot;,
+    &quot;./**/jest-setup.ts$&quot;,
+    &quot;.*.js$&quot;
+  ]
+}</file><file path="libs/database/eslint.config.mjs">import baseConfig from &apos;../../eslint.config.mjs&apos;;
+
+export default [
+  ...baseConfig,
+  {
+    files: [&apos;**/*.json&apos;],
+    rules: {
+      &apos;@nx/dependency-checks&apos;: [
+        &apos;error&apos;,
+        {
+          ignoredFiles: [&apos;{projectRoot}/eslint.config.{js,cjs,mjs,ts,cts,mts}&apos;],
+        },
+      ],
+    },
+    languageOptions: {
+      parser: await import(&apos;jsonc-eslint-parser&apos;),
+    },
+  },
+];</file><file path="libs/database/jest.config.cts">/* eslint-disable */
+const { readFileSync } = require(&apos;fs&apos;);
+
+// Reading the SWC compilation config and remove the &quot;exclude&quot;
+// for the test files to be compiled by SWC
+const { exclude: _, ...swcJestConfig } = JSON.parse(
+  readFileSync(`${__dirname}/.swcrc`, &apos;utf-8&apos;),
+);
+
+// disable .swcrc look-up by SWC core because we&apos;re passing in swcJestConfig ourselves.
+// If we do not disable this, SWC Core will read .swcrc and won&apos;t transform our test files due to &quot;exclude&quot;
+if (swcJestConfig.swcrc === undefined) {
+  swcJestConfig.swcrc = false;
+}
+
+// Uncomment if using global setup/teardown files being transformed via swc
+// https://nx.dev/nx-api/jest/documents/overview#global-setupteardown-with-nx-libraries
+// jest needs EsModule Interop to find the default exported setup/teardown functions
+// swcJestConfig.module.noInterop = false;
+
+module.exports = {
+  displayName: &apos;database&apos;,
+  preset: &apos;../../jest.preset.js&apos;,
+  transform: {
+    &apos;^.+\\.[tj]s$&apos;: [&apos;@swc/jest&apos;, swcJestConfig],
+  },
+  moduleFileExtensions: [&apos;ts&apos;, &apos;js&apos;, &apos;html&apos;],
+  testEnvironment: &apos;node&apos;,
+  coverageDirectory: &apos;../../coverage/libs/database&apos;,
+};</file><file path="libs/database/package.json">{
+  &quot;name&quot;: &quot;@atomicflow/database&quot;,
+  &quot;version&quot;: &quot;0.0.1&quot;,
+  &quot;private&quot;: true,
+  &quot;type&quot;: &quot;commonjs&quot;,
+  &quot;main&quot;: &quot;./src/index.js&quot;,
+  &quot;types&quot;: &quot;./src/index.d.ts&quot;,
+  &quot;dependencies&quot;: {
+    &quot;@swc/helpers&quot;: &quot;~0.5.11&quot;
+  }
+}</file><file path="libs/database/prisma/attendance/migrations/20260131170138_init_attendance_db/migration.sql">CREATE TABLE &quot;shifts&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;name&quot; TEXT NOT NULL,
+    &quot;startTime&quot; TEXT NOT NULL,
+    &quot;endTime&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;shifts_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;locations&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;name&quot; TEXT NOT NULL,
+    &quot;latitude&quot; DOUBLE PRECISION NOT NULL,
+    &quot;longitude&quot; DOUBLE PRECISION NOT NULL,
+    &quot;radiusMeter&quot; INTEGER NOT NULL DEFAULT 100,
+    CONSTRAINT &quot;locations_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;attendance_logs&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;userId&quot; TEXT NOT NULL,
+    &quot;shiftId&quot; TEXT NOT NULL,
+    &quot;checkIn&quot; TIMESTAMP(3) NOT NULL,
+    &quot;checkOut&quot; TIMESTAMP(3),
+    &quot;status&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;attendance_logs_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE INDEX &quot;attendance_logs_userId_idx&quot; ON &quot;attendance_logs&quot;(&quot;userId&quot;);
+ALTER TABLE &quot;attendance_logs&quot; ADD CONSTRAINT &quot;attendance_logs_shiftId_fkey&quot; FOREIGN KEY (&quot;shiftId&quot;) REFERENCES &quot;shifts&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;</file><file path="libs/database/prisma/attendance/migrations/migration_lock.toml"># Please do not edit this file manually
+# It should be added in your version-control system (e.g., Git)
+provider = &quot;postgresql&quot;</file><file path="libs/database/prisma/attendance/prisma.config.ts">import &apos;dotenv/config&apos;;
+import { defineConfig, env } from &apos;prisma/config&apos;;
+export default defineConfig({
+  schema: &apos;schema.prisma&apos;,
+  migrations: {
+    path: &apos;migrations&apos;,
+    seed: &apos;seed.ts&apos;,
+  },
+  datasource: {
+    url: env(&apos;DATABASE_URL_ATTENDANCE&apos;),
+  },
+});</file><file path="libs/database/prisma/attendance/schema.prisma">// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = &quot;prisma-client-js&quot;
+  output   = &quot;../../src/attendance/generated/prisma&quot;
+}
+
+datasource db {
+  provider = &quot;postgresql&quot;
+}
+
+model Shift {
+  id          String   @id @default(uuid())
+  name        String
+  startTime   String
+  endTime     String
+  logs        AttendanceLog[]
+
+  @@map(&quot;shifts&quot;)
+}
+
+model Location {
+  id          String   @id @default(uuid())
+  name        String
+  latitude    Float
+  longitude   Float
+  radiusMeter Int      @default(100)
+
+  @@map(&quot;locations&quot;)
+}
+
+model AttendanceLog {
+  id          String   @id @default(uuid())
+  userId      String
+  shiftId     String
+  checkIn     DateTime
+  checkOut    DateTime?
+  status      String
+  shift       Shift    @relation(fields: [shiftId], references: [id])
+
+  @@index([userId])
+  @@map(&quot;attendance_logs&quot;)
+}</file><file path="libs/database/prisma/auth/migrations/20260131170108_init_auth_db/migration.sql">CREATE TABLE &quot;users&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;email&quot; TEXT NOT NULL,
+    &quot;password&quot; TEXT NOT NULL,
+    &quot;isTwoFaEnabled&quot; BOOLEAN NOT NULL DEFAULT false,
+    &quot;twoFaSecret&quot; TEXT,
+    &quot;createdAt&quot; TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    &quot;updatedAt&quot; TIMESTAMP(3) NOT NULL,
+    CONSTRAINT &quot;users_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;roles&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;name&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;roles_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;permissions&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;action&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;permissions_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;users_roles&quot; (
+    &quot;userId&quot; TEXT NOT NULL,
+    &quot;roleId&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;users_roles_pkey&quot; PRIMARY KEY (&quot;userId&quot;,&quot;roleId&quot;)
+);
+CREATE TABLE &quot;roles_permissions&quot; (
+    &quot;roleId&quot; TEXT NOT NULL,
+    &quot;permissionId&quot; TEXT NOT NULL,
+    CONSTRAINT &quot;roles_permissions_pkey&quot; PRIMARY KEY (&quot;roleId&quot;,&quot;permissionId&quot;)
+);
+CREATE UNIQUE INDEX &quot;users_email_key&quot; ON &quot;users&quot;(&quot;email&quot;);
+CREATE UNIQUE INDEX &quot;roles_name_key&quot; ON &quot;roles&quot;(&quot;name&quot;);
+CREATE UNIQUE INDEX &quot;permissions_action_key&quot; ON &quot;permissions&quot;(&quot;action&quot;);
+ALTER TABLE &quot;users_roles&quot; ADD CONSTRAINT &quot;users_roles_userId_fkey&quot; FOREIGN KEY (&quot;userId&quot;) REFERENCES &quot;users&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE &quot;users_roles&quot; ADD CONSTRAINT &quot;users_roles_roleId_fkey&quot; FOREIGN KEY (&quot;roleId&quot;) REFERENCES &quot;roles&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE &quot;roles_permissions&quot; ADD CONSTRAINT &quot;roles_permissions_roleId_fkey&quot; FOREIGN KEY (&quot;roleId&quot;) REFERENCES &quot;roles&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE &quot;roles_permissions&quot; ADD CONSTRAINT &quot;roles_permissions_permissionId_fkey&quot; FOREIGN KEY (&quot;permissionId&quot;) REFERENCES &quot;permissions&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;</file><file path="libs/database/prisma/auth/migrations/migration_lock.toml"># Please do not edit this file manually
+# It should be added in your version-control system (e.g., Git)
+provider = &quot;postgresql&quot;</file><file path="libs/database/prisma/auth/prisma.config.ts">import &apos;dotenv/config&apos;;
+import { defineConfig, env } from &apos;prisma/config&apos;;
+export default defineConfig({
+  schema: &apos;schema.prisma&apos;,
+  migrations: {
+    path: &apos;migrations&apos;,
+    seed: &apos;seed.ts&apos;,
+  },
+  datasource: {
+    url: env(&apos;DATABASE_URL_AUTH&apos;),
+  },
+});</file><file path="libs/database/prisma/auth/schema.prisma">// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider     = &quot;prisma-client-js&quot;
+  output       = &quot;../../src/auth/generated/prisma&quot;
+}
+
+datasource db {
+  provider = &quot;postgresql&quot;
+}
+
+model User {
+  id             String   @id @default(uuid())
+  email          String   @unique
+  password       String
+  isTwoFaEnabled Boolean  @default(false)
+  twoFaSecret    String?
+  
+  roles          UserRole[]
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@map(&quot;users&quot;)
+}
+
+model Role {
+  id          String   @id @default(uuid())
+  name        String   @unique // ADMIN, MANAGER, STAFF
+  permissions RolePermission[]
+  users       UserRole[]
+
+  @@map(&quot;roles&quot;)
+}
+
+model Permission {
+  id     String   @id @default(uuid())
+  action String   @unique // expense:approve, attendance:read
+  roles  RolePermission[]
+
+  @@map(&quot;permissions&quot;)
+}
+
+// Many-to-Many Relations
+model UserRole {
+  userId String
+  roleId String
+  user   User @relation(fields: [userId], references: [id])
+  role   Role @relation(fields: [roleId], references: [id])
+
+  @@id([userId, roleId])
+  @@map(&quot;users_roles&quot;)
+}
+
+model RolePermission {
+  roleId       String
+  permissionId String
+  role         Role       @relation(fields: [roleId], references: [id])
+  permission   Permission @relation(fields: [permissionId], references: [id])
+
+  @@id([roleId, permissionId])
+  @@map(&quot;roles_permissions&quot;)
+}</file><file path="libs/database/prisma/expense/migrations/20260131170125_init_expense_db/migration.sql">CREATE TABLE &quot;departments&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;name&quot; TEXT NOT NULL,
+    &quot;budgetLimit&quot; DECIMAL(15,2) NOT NULL,
+    &quot;currentBalance&quot; DECIMAL(15,2) NOT NULL,
+    &quot;version&quot; INTEGER NOT NULL DEFAULT 0,
+    CONSTRAINT &quot;departments_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;expense_requests&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;userId&quot; TEXT NOT NULL,
+    &quot;departmentId&quot; TEXT NOT NULL,
+    &quot;amount&quot; DECIMAL(15,2) NOT NULL,
+    &quot;description&quot; TEXT NOT NULL,
+    &quot;status&quot; TEXT NOT NULL,
+    &quot;proofUrl&quot; TEXT,
+    CONSTRAINT &quot;expense_requests_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;approvals&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;requestId&quot; TEXT NOT NULL,
+    &quot;approverId&quot; TEXT NOT NULL,
+    &quot;status&quot; TEXT NOT NULL,
+    &quot;notes&quot; TEXT,
+    CONSTRAINT &quot;approvals_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+CREATE TABLE &quot;ledgers&quot; (
+    &quot;id&quot; TEXT NOT NULL,
+    &quot;transactionType&quot; TEXT NOT NULL,
+    &quot;amount&quot; DECIMAL(15,2) NOT NULL,
+    &quot;referenceId&quot; TEXT NOT NULL,
+    &quot;createdAt&quot; TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT &quot;ledgers_pkey&quot; PRIMARY KEY (&quot;id&quot;)
+);
+ALTER TABLE &quot;expense_requests&quot; ADD CONSTRAINT &quot;expense_requests_departmentId_fkey&quot; FOREIGN KEY (&quot;departmentId&quot;) REFERENCES &quot;departments&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE &quot;approvals&quot; ADD CONSTRAINT &quot;approvals_requestId_fkey&quot; FOREIGN KEY (&quot;requestId&quot;) REFERENCES &quot;expense_requests&quot;(&quot;id&quot;) ON DELETE RESTRICT ON UPDATE CASCADE;</file><file path="libs/database/prisma/expense/migrations/migration_lock.toml"># Please do not edit this file manually
+# It should be added in your version-control system (e.g., Git)
+provider = &quot;postgresql&quot;</file><file path="libs/database/prisma/expense/prisma.config.ts">import &apos;dotenv/config&apos;;
+import { defineConfig, env } from &apos;prisma/config&apos;;
+export default defineConfig({
+  schema: &apos;schema.prisma&apos;,
+  migrations: {
+    path: &apos;migrations&apos;,
+    seed: &apos;seed.ts&apos;,
+  },
+  datasource: {
+    url: env(&apos;DATABASE_URL_EXPENSE&apos;),
+  },
+});</file><file path="libs/database/prisma/expense/schema.prisma">// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider     = &quot;prisma-client-js&quot;
+  output       = &quot;../../src/expense/generated/prisma&quot;
+}
+
+datasource db {
+  provider = &quot;postgresql&quot;
+}
+
+model Department {
+  id             String   @id @default(uuid())
+  name           String
+  budgetLimit    Decimal  @db.Decimal(15, 2)
+  currentBalance Decimal  @db.Decimal(15, 2)
+  
+  expenses       ExpenseRequest[]
+  
+  // Optimistic Locking version
+  version        Int      @default(0) 
+
+  @@map(&quot;departments&quot;)
+}
+
+model ExpenseRequest {
+  id           String   @id @default(uuid())
+  userId       String
+  departmentId String
+  amount       Decimal  @db.Decimal(15, 2)
+  description  String
+  status       String   // PENDING, APPROVED, PAID, REJECTED
+  proofUrl     String?
+  
+  department   Department @relation(fields: [departmentId], references: [id])
+  approvals    Approval[]
+
+  @@map(&quot;expense_requests&quot;)
+}
+
+model Approval {
+  id         String   @id @default(uuid())
+  requestId  String
+  approverId String
+  status     String
+  notes      String?
+  
+  request    ExpenseRequest @relation(fields: [requestId], references: [id])
+
+  @@map(&quot;approvals&quot;)
+}
+
+model Ledger {
+  id              String   @id @default(uuid())
+  transactionType String   // DEBIT, CREDIT
+  amount          Decimal  @db.Decimal(15, 2)
+  referenceId     String   // ID ExpenseRequest
+  createdAt       DateTime @default(now())
+
+  @@map(&quot;ledgers&quot;)
+}</file><file path="libs/database/README.md"># database
+
+This library was generated with [Nx](https://nx.dev).
+
+## Building
+
+Run `nx build database` to build the library.
+
+## Running unit tests
+
+Run `nx test database` to execute the unit tests via [Jest](https://jestjs.io).</file><file path="libs/database/src/index.ts">export * from &apos;./lib/database&apos;;
+export * from &apos;./auth/auth-prisma.module&apos;;
+export * from &apos;./auth/auth-prisma.service&apos;;
+export * from &apos;./attendance/attendance-prisma.module&apos;;
+export * from &apos;./attendance/attendance-prisma.service&apos;;
+export * from &apos;./expense/expense-prisma.module&apos;;
+export * from &apos;./expense/expense-prisma.service&apos;;</file><file path="libs/database/src/lib/database.spec.ts">import { database } from &apos;./database&apos;;
+describe(&apos;database&apos;, () =&gt; {
+  it(&apos;should work&apos;, () =&gt; {
+    expect(database()).toEqual(&apos;database&apos;);
+  });
+});</file><file path="libs/database/src/lib/database.ts">export function database(): string {
+  return &apos;database&apos;;
+}</file><file path="libs/database/tsconfig.json">{
+  &quot;extends&quot;: &quot;../../tsconfig.base.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;forceConsistentCasingInFileNames&quot;: true,
+    &quot;strict&quot;: true,
+    &quot;importHelpers&quot;: true,
+    &quot;noImplicitOverride&quot;: true,
+    &quot;noImplicitReturns&quot;: true,
+    &quot;noFallthroughCasesInSwitch&quot;: true,
+    &quot;noPropertyAccessFromIndexSignature&quot;: true
+  },
+  &quot;files&quot;: [],
+  &quot;include&quot;: [],
+  &quot;references&quot;: [
+    {
+      &quot;path&quot;: &quot;./tsconfig.lib.json&quot;
+    },
+    {
+      &quot;path&quot;: &quot;./tsconfig.spec.json&quot;
+    }
+  ]
+}</file><file path="libs/database/tsconfig.lib.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;declaration&quot;: true,
+    &quot;types&quot;: [&quot;node&quot;]
+  },
+  &quot;include&quot;: [&quot;src/**/*.ts&quot;],
+  &quot;exclude&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.test.ts&quot;
+  ]
+}</file><file path="libs/database/tsconfig.spec.json">{
+  &quot;extends&quot;: &quot;./tsconfig.json&quot;,
+  &quot;compilerOptions&quot;: {
+    &quot;outDir&quot;: &quot;../../dist/out-tsc&quot;,
+    &quot;module&quot;: &quot;commonjs&quot;,
+    &quot;moduleResolution&quot;: &quot;node10&quot;,
+    &quot;types&quot;: [&quot;jest&quot;, &quot;node&quot;]
+  },
+  &quot;include&quot;: [
+    &quot;jest.config.ts&quot;,
+    &quot;jest.config.cts&quot;,
+    &quot;src/**/*.test.ts&quot;,
+    &quot;src/**/*.spec.ts&quot;,
+    &quot;src/**/*.d.ts&quot;
+  ]
+}</file><file path="apps/auth-service/webpack.config.js">const { NxAppWebpackPlugin } = require(&apos;@nx/webpack/app-plugin&apos;);
+const { join } = require(&apos;path&apos;);
+module.exports = {
+  output: {
+    path: join(__dirname, &apos;../../dist/apps/auth-service&apos;),
+    clean: true,
+    ...(process.env.NODE_ENV !== &apos;production&apos; &amp;&amp; {
+      devtoolModuleFilenameTemplate: &apos;[absolute-resource-path]&apos;,
+    }),
+  },
+  ignoreWarnings: [
+    {
+      module: /libs[\\/]database/,
+      message: /Failed to parse source map/,
+    },
+  ],
+  plugins: [
+    new NxAppWebpackPlugin({
+      target: &apos;node&apos;,
+      compiler: &apos;tsc&apos;,
+      main: &apos;./src/main.ts&apos;,
+      tsConfig: &apos;./tsconfig.app.json&apos;,
+      assets: [&apos;./src/assets&apos;],
+      optimization: false,
+      outputHashing: &apos;none&apos;,
+      generatePackageJson: true,
+      sourceMap: true,
+    }),
+  ],
+};</file><file path="libs/common/src/index.ts">export * from &apos;./lib/common&apos;;
+export * from &apos;./schemas/auth&apos;;
+export * from &apos;./dto/auth&apos;;</file><file path="libs/database/project.json">{
+  &quot;name&quot;: &quot;database&quot;,
+  &quot;$schema&quot;: &quot;../../node_modules/nx/schemas/project-schema.json&quot;,
+  &quot;sourceRoot&quot;: &quot;libs/database/src&quot;,
+  &quot;projectType&quot;: &quot;library&quot;,
+  &quot;tags&quot;: [],
+  &quot;targets&quot;: {
+    &quot;migrate-all&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;dependsOn&quot;: [&quot;migrate-auth&quot;, &quot;migrate-attendance&quot;, &quot;migrate-expense&quot;],
+      &quot;options&quot;: { &quot;command&quot;: &quot;echo All migrations completed successfully&quot; }
+    },
+
+    &quot;generate-all&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;dependsOn&quot;: [&quot;generate-auth&quot;, &quot;generate-attendance&quot;, &quot;generate-expense&quot;],
+      &quot;options&quot;: { &quot;command&quot;: &quot;echo All generations completed successfully&quot; }
+    },
+
+    &quot;seed-all&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;dependsOn&quot;: [&quot;seed-auth&quot;, &quot;seed-attendance&quot;, &quot;seed-expense&quot;],
+      &quot;options&quot;: { &quot;command&quot;: &quot;echo All seeds completed successfully&quot; }
+    },
+
+    &quot;migrate-auth&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/auth&quot;,
+        &quot;commands&quot;: [&quot;npx prisma migrate dev&quot;]
+      }
+    },
+
+    &quot;generate-auth&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;outputs&quot;: [&quot;{projectRoot}/src/auth/generated&quot;],
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/auth&quot;,
+        &quot;commands&quot;: [&quot;npx prisma generate&quot;]
+      }
+    },
+
+    &quot;seed-auth&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/auth&quot;,
+        &quot;commands&quot;: [&quot;npx prisma db seed&quot;]
+      }
+    },
+
+    &quot;migrate-attendance&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/attendance&quot;,
+        &quot;commands&quot;: [&quot;npx prisma migrate dev&quot;]
+      }
+    },
+
+    &quot;generate-attendance&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;outputs&quot;: [&quot;{projectRoot}/src/attendance/generated&quot;],
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/attendance&quot;,
+        &quot;commands&quot;: [&quot;npx prisma generate&quot;]
+      }
+    },
+
+    &quot;seed-attendance&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/attendance&quot;,
+        &quot;commands&quot;: [&quot;npx prisma db seed&quot;]
+      }
+    },
+
+    &quot;migrate-expense&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/expense&quot;,
+        &quot;commands&quot;: [&quot;npx prisma migrate dev&quot;]
+      }
+    },
+
+    &quot;generate-expense&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;outputs&quot;: [&quot;{projectRoot}/src/expense/generated&quot;],
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/expense&quot;,
+        &quot;commands&quot;: [&quot;npx prisma generate&quot;]
+      }
+    },
+
+    &quot;seed-expense&quot;: {
+      &quot;executor&quot;: &quot;nx:run-commands&quot;,
+      &quot;options&quot;: {
+        &quot;envFile&quot;: &quot;.env&quot;,
+        &quot;cwd&quot;: &quot;libs/database/prisma/expense&quot;,
+        &quot;commands&quot;: [&quot;npx prisma db seed&quot;]
+      }
+    },
+
+    &quot;build&quot;: {
+      &quot;executor&quot;: &quot;@nx/js:swc&quot;,
+      &quot;outputs&quot;: [&quot;{options.outputPath}&quot;],
+      &quot;options&quot;: {
+        &quot;outputPath&quot;: &quot;dist/libs/database&quot;,
+        &quot;main&quot;: &quot;libs/database/src/index.ts&quot;,
+        &quot;tsConfig&quot;: &quot;libs/database/tsconfig.lib.json&quot;,
+        &quot;assets&quot;: [&quot;libs/database/*.md&quot;]
+      }
+    }
+  }
+}</file><file path="tsconfig.base.json">{
+  &quot;compileOnSave&quot;: false,
+  &quot;compilerOptions&quot;: {
+    &quot;rootDir&quot;: &quot;.&quot;,
+    &quot;sourceMap&quot;: true,
+    &quot;declaration&quot;: false,
+    &quot;moduleResolution&quot;: &quot;node&quot;,
+    &quot;emitDecoratorMetadata&quot;: true,
+    &quot;experimentalDecorators&quot;: true,
+    &quot;importHelpers&quot;: true,
+    &quot;target&quot;: &quot;es2015&quot;,
+    &quot;module&quot;: &quot;esnext&quot;,
+    &quot;lib&quot;: [&quot;es2020&quot;, &quot;dom&quot;],
+    &quot;skipLibCheck&quot;: true,
+    &quot;skipDefaultLibCheck&quot;: true,
+    &quot;baseUrl&quot;: &quot;.&quot;,
+    &quot;paths&quot;: {
+      &quot;@atomicflow/common&quot;: [&quot;libs/common/src/index.ts&quot;],
+      &quot;@atomicflow/database&quot;: [&quot;libs/database/src/index.ts&quot;],
+      &quot;@atomicflow/database/auth&quot;: [
+        &quot;libs/database/src/auth/generated/prisma/index.d.ts&quot;
+      ],
+      &quot;@atomicflow/database/expense&quot;: [
+        &quot;libs/database/src/expense/generated/prisma/index.d.ts&quot;
+      ],
+      &quot;@atomicflow/database/attendance&quot;: [
+        &quot;libs/database/src/attendance/generated/prisma/index.d.ts&quot;
+      ]
+    }
+  },
+  &quot;exclude&quot;: [&quot;node_modules&quot;, &quot;tmp&quot;, &quot;generated/prisma&quot;]
+}</file><file path="nx.json">{
+  &quot;$schema&quot;: &quot;./node_modules/nx/schemas/nx-schema.json&quot;,
+  &quot;defaultBase&quot;: &quot;master&quot;,
+  &quot;namedInputs&quot;: {
+    &quot;default&quot;: [&quot;{projectRoot}/**/*&quot;, &quot;sharedGlobals&quot;],
+    &quot;production&quot;: [
+      &quot;default&quot;,
+      &quot;!{projectRoot}/.eslintrc.json&quot;,
+      &quot;!{projectRoot}/eslint.config.mjs&quot;,
+      &quot;!{projectRoot}/**/?(*.)+(spec|test).[jt]s?(x)?(.snap)&quot;,
+      &quot;!{projectRoot}/tsconfig.spec.json&quot;,
+      &quot;!{projectRoot}/jest.config.[jt]s&quot;,
+      &quot;!{projectRoot}/src/test-setup.[jt]s&quot;,
+      &quot;!{projectRoot}/test-setup.[jt]s&quot;,
+      &quot;!{projectRoot}/cypress/**/*&quot;,
+      &quot;!{projectRoot}/**/*.cy.[jt]s?(x)&quot;,
+      &quot;!{projectRoot}/cypress.config.[jt]s&quot;,
+      &quot;!{projectRoot}/src/auth/generated/**/*&quot;,
+      &quot;!{projectRoot}/src/attendance/generated/**/*&quot;,
+      &quot;!{projectRoot}/src/expense/generated/**/*&quot;
+    ],
+    &quot;sharedGlobals&quot;: []
+  },
+  &quot;plugins&quot;: [
+    {
+      &quot;plugin&quot;: &quot;@nx/webpack/plugin&quot;,
+      &quot;options&quot;: {
+        &quot;buildTargetName&quot;: &quot;build&quot;,
+        &quot;serveTargetName&quot;: &quot;serve&quot;,
+        &quot;previewTargetName&quot;: &quot;preview&quot;,
+        &quot;buildDepsTargetName&quot;: &quot;build-deps&quot;,
+        &quot;watchDepsTargetName&quot;: &quot;watch-deps&quot;,
+        &quot;serveStaticTargetName&quot;: &quot;serve-static&quot;
+      }
+    },
+    {
+      &quot;plugin&quot;: &quot;@nx/eslint/plugin&quot;,
+      &quot;options&quot;: {
+        &quot;targetName&quot;: &quot;lint&quot;
+      }
+    },
+    {
+      &quot;plugin&quot;: &quot;@nx/jest/plugin&quot;,
+      &quot;options&quot;: {
+        &quot;targetName&quot;: &quot;test&quot;
+      },
+      &quot;exclude&quot;: [
+        &quot;apps/api-gateway-e2e/**/*&quot;,
+        &quot;apps/auth-service-e2e/**/*&quot;,
+        &quot;apps/attendance-service-e2e/**/*&quot;,
+        &quot;apps/expense-service-e2e/**/*&quot;,
+        &quot;apps/notification-service-e2e/**/*&quot;
+      ]
+    },
+    {
+      &quot;plugin&quot;: &quot;@nx/vite/plugin&quot;,
+      &quot;options&quot;: {
+        &quot;buildTargetName&quot;: &quot;build&quot;,
+        &quot;testTargetName&quot;: &quot;test&quot;,
+        &quot;serveTargetName&quot;: &quot;serve&quot;,
+        &quot;devTargetName&quot;: &quot;dev&quot;,
+        &quot;previewTargetName&quot;: &quot;preview&quot;,
+        &quot;serveStaticTargetName&quot;: &quot;serve-static&quot;,
+        &quot;typecheckTargetName&quot;: &quot;typecheck&quot;,
+        &quot;buildDepsTargetName&quot;: &quot;build-deps&quot;,
+        &quot;watchDepsTargetName&quot;: &quot;watch-deps&quot;
+      }
+    },
+    {
+      &quot;plugin&quot;: &quot;@nx/vitest&quot;,
+      &quot;options&quot;: {
+        &quot;testTargetName&quot;: &quot;test&quot;,
+        &quot;ciTargetName&quot;: &quot;test-ci&quot;,
+        &quot;testMode&quot;: &quot;watch&quot;
+      }
+    },
+    {
+      &quot;plugin&quot;: &quot;@nx/cypress/plugin&quot;,
+      &quot;options&quot;: {
+        &quot;targetName&quot;: &quot;e2e&quot;,
+        &quot;openTargetName&quot;: &quot;open-cypress&quot;,
+        &quot;componentTestingTargetName&quot;: &quot;component-test&quot;,
+        &quot;ciTargetName&quot;: &quot;e2e-ci&quot;
+      }
+    }
+  ],
+  &quot;generators&quot;: {
+    &quot;@nx/react&quot;: {
+      &quot;application&quot;: {
+        &quot;babel&quot;: true,
+        &quot;style&quot;: &quot;css&quot;,
+        &quot;linter&quot;: &quot;eslint&quot;,
+        &quot;bundler&quot;: &quot;vite&quot;
+      },
+      &quot;component&quot;: {
+        &quot;style&quot;: &quot;css&quot;
+      },
+      &quot;library&quot;: {
+        &quot;style&quot;: &quot;css&quot;,
+        &quot;linter&quot;: &quot;eslint&quot;
+      }
+    }
+  },
+  &quot;targetDefaults&quot;: {
+    &quot;build&quot;: {
+      &quot;dependsOn&quot;: [&quot;^build&quot;],
+      &quot;inputs&quot;: [&quot;production&quot;, &quot;^production&quot;]
+    },
+    &quot;@nx/js:swc&quot;: {
+      &quot;cache&quot;: true,
+      &quot;dependsOn&quot;: [&quot;^build&quot;],
+      &quot;inputs&quot;: [&quot;production&quot;, &quot;^production&quot;]
+    }
+  }
+}</file><file path="package.json">{
+  &quot;name&quot;: &quot;@atomicflow/source&quot;,
+  &quot;version&quot;: &quot;0.0.0&quot;,
+  &quot;license&quot;: &quot;MIT&quot;,
+  &quot;scripts&quot;: {
+    &quot;prisma:migrate:auth&quot;: &quot;nx run database:migrate-auth&quot;,
+    &quot;prisma:generate:auth&quot;: &quot;nx run database:generate-auth&quot;,
+    &quot;prisma:seed:auth&quot;: &quot;nx run database:seed-auth&quot;,
+    &quot;prisma:migrate:attendance&quot;: &quot;nx run database:migrate-attendance&quot;,
+    &quot;prisma:generate:attendance&quot;: &quot;nx run database:generate-attendance&quot;,
+    &quot;prisma:seed:attendance&quot;: &quot;nx run database:seed-attendance&quot;,
+    &quot;prisma:migrate:expense&quot;: &quot;nx run database:migrate-expense&quot;,
+    &quot;prisma:generate:expense&quot;: &quot;nx run database:generate-expense&quot;,
+    &quot;prisma:seed:expense&quot;: &quot;nx run database:seed-expense&quot;,
+    &quot;prisma:migrate:all&quot;: &quot;nx run database:migrate-all&quot;,
+    &quot;prisma:generate:all&quot;: &quot;nx run database:generate-all&quot;,
+    &quot;prisma:seed:all&quot;: &quot;nx run database:seed-all&quot;
+  },
+  &quot;private&quot;: true,
+  &quot;devDependencies&quot;: {
+    &quot;@eslint/js&quot;: &quot;^9.8.0&quot;,
+    &quot;@nestjs/schematics&quot;: &quot;^11.0.0&quot;,
+    &quot;@nestjs/testing&quot;: &quot;^11.0.0&quot;,
+    &quot;@nx/cypress&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/eslint&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/eslint-plugin&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/jest&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/js&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/nest&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/node&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/react&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/vite&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/vitest&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/web&quot;: &quot;^22.4.4&quot;,
+    &quot;@nx/webpack&quot;: &quot;22.4.4&quot;,
+    &quot;@nx/workspace&quot;: &quot;22.4.4&quot;,
+    &quot;@swc-node/register&quot;: &quot;~1.9.1&quot;,
+    &quot;@swc/cli&quot;: &quot;~0.6.0&quot;,
+    &quot;@swc/core&quot;: &quot;~1.5.7&quot;,
+    &quot;@swc/helpers&quot;: &quot;~0.5.11&quot;,
+    &quot;@swc/jest&quot;: &quot;~0.2.38&quot;,
+    &quot;@testing-library/dom&quot;: &quot;10.4.0&quot;,
+    &quot;@testing-library/react&quot;: &quot;16.3.0&quot;,
+    &quot;@types/jest&quot;: &quot;^30.0.0&quot;,
+    &quot;@types/node&quot;: &quot;20.19.9&quot;,
+    &quot;@types/pg&quot;: &quot;^8.16.0&quot;,
+    &quot;@types/react&quot;: &quot;^19.0.0&quot;,
+    &quot;@types/react-dom&quot;: &quot;^19.0.0&quot;,
+    &quot;@vitejs/plugin-react&quot;: &quot;^4.2.0&quot;,
+    &quot;@vitest/coverage-v8&quot;: &quot;^4.0.0&quot;,
+    &quot;@vitest/ui&quot;: &quot;^4.0.0&quot;,
+    &quot;cypress&quot;: &quot;^15.8.0&quot;,
+    &quot;dotenv&quot;: &quot;^17.2.3&quot;,
+    &quot;eslint&quot;: &quot;^9.8.0&quot;,
+    &quot;eslint-config-prettier&quot;: &quot;^10.0.0&quot;,
+    &quot;eslint-plugin-cypress&quot;: &quot;^3.5.0&quot;,
+    &quot;eslint-plugin-import&quot;: &quot;2.31.0&quot;,
+    &quot;eslint-plugin-jsx-a11y&quot;: &quot;6.10.1&quot;,
+    &quot;eslint-plugin-react&quot;: &quot;7.35.0&quot;,
+    &quot;eslint-plugin-react-hooks&quot;: &quot;5.0.0&quot;,
+    &quot;jest&quot;: &quot;^30.0.2&quot;,
+    &quot;jest-environment-node&quot;: &quot;^30.0.2&quot;,
+    &quot;jest-util&quot;: &quot;^30.0.2&quot;,
+    &quot;jiti&quot;: &quot;2.4.2&quot;,
+    &quot;jsdom&quot;: &quot;~22.1.0&quot;,
+    &quot;jsonc-eslint-parser&quot;: &quot;^2.1.0&quot;,
+    &quot;nx&quot;: &quot;22.4.4&quot;,
+    &quot;prettier&quot;: &quot;~3.6.2&quot;,
+    &quot;prisma&quot;: &quot;^7.3.0&quot;,
+    &quot;ts-jest&quot;: &quot;^29.4.0&quot;,
+    &quot;ts-node&quot;: &quot;10.9.1&quot;,
+    &quot;tslib&quot;: &quot;^2.3.0&quot;,
+    &quot;typescript&quot;: &quot;~5.9.2&quot;,
+    &quot;typescript-eslint&quot;: &quot;^8.40.0&quot;,
+    &quot;vite&quot;: &quot;^7.0.0&quot;,
+    &quot;vitest&quot;: &quot;^4.0.0&quot;,
+    &quot;webpack-cli&quot;: &quot;^5.1.4&quot;
+  },
+  &quot;dependencies&quot;: {
+    &quot;@nestjs/common&quot;: &quot;^11.0.0&quot;,
+    &quot;@nestjs/config&quot;: &quot;^4.0.2&quot;,
+    &quot;@nestjs/core&quot;: &quot;^11.0.0&quot;,
+    &quot;@nestjs/jwt&quot;: &quot;^11.0.2&quot;,
+    &quot;@nestjs/passport&quot;: &quot;^11.0.5&quot;,
+    &quot;@nestjs/platform-express&quot;: &quot;^11.0.0&quot;,
+    &quot;@nestjs/swagger&quot;: &quot;^11.2.5&quot;,
+    &quot;@prisma/adapter-pg&quot;: &quot;^7.3.0&quot;,
+    &quot;@prisma/client&quot;: &quot;^7.3.0&quot;,
+    &quot;argon2&quot;: &quot;^0.44.0&quot;,
+    &quot;axios&quot;: &quot;^1.6.0&quot;,
+    &quot;nestjs-zod&quot;: &quot;^5.1.1&quot;,
+    &quot;passport&quot;: &quot;^0.7.0&quot;,
+    &quot;passport-jwt&quot;: &quot;^4.0.1&quot;,
+    &quot;pg&quot;: &quot;^8.18.0&quot;,
+    &quot;react&quot;: &quot;^19.0.0&quot;,
+    &quot;react-dom&quot;: &quot;^19.0.0&quot;,
+    &quot;react-router-dom&quot;: &quot;6.30.3&quot;,
+    &quot;reflect-metadata&quot;: &quot;^0.1.13&quot;,
+    &quot;rxjs&quot;: &quot;^7.8.0&quot;
+  }
+}</file></files></repomix>
