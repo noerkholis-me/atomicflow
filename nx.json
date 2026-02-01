@@ -14,7 +14,10 @@
       "!{projectRoot}/test-setup.[jt]s",
       "!{projectRoot}/cypress/**/*",
       "!{projectRoot}/**/*.cy.[jt]s?(x)",
-      "!{projectRoot}/cypress.config.[jt]s"
+      "!{projectRoot}/cypress.config.[jt]s",
+      "!{projectRoot}/src/auth/generated/**/*",
+      "!{projectRoot}/src/attendance/generated/**/*",
+      "!{projectRoot}/src/expense/generated/**/*"
     ],
     "sharedGlobals": []
   },
@@ -99,6 +102,10 @@
     }
   },
   "targetDefaults": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["production", "^production"]
+    },
     "@nx/js:swc": {
       "cache": true,
       "dependsOn": ["^build"],
