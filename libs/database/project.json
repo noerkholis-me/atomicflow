@@ -5,6 +5,108 @@
   "projectType": "library",
   "tags": [],
   "targets": {
+    "migrate-all": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["migrate-auth", "migrate-attendance", "migrate-expense"],
+      "options": { "command": "echo All migrations completed successfully" }
+    },
+
+    "generate-all": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["generate-auth", "generate-attendance", "generate-expense"],
+      "options": { "command": "echo All generations completed successfully" }
+    },
+
+    "seed-all": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["seed-auth", "seed-attendance", "seed-expense"],
+      "options": { "command": "echo All seeds completed successfully" }
+    },
+
+    "migrate-auth": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/auth",
+        "commands": ["npx prisma migrate dev"]
+      }
+    },
+
+    "generate-auth": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/src/auth/generated"],
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/auth",
+        "commands": ["npx prisma generate"]
+      }
+    },
+
+    "seed-auth": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/auth",
+        "commands": ["npx prisma db seed"]
+      }
+    },
+
+    "migrate-attendance": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/attendance",
+        "commands": ["npx prisma migrate dev"]
+      }
+    },
+
+    "generate-attendance": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/src/attendance/generated"],
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/attendance",
+        "commands": ["npx prisma generate"]
+      }
+    },
+
+    "seed-attendance": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/attendance",
+        "commands": ["npx prisma db seed"]
+      }
+    },
+
+    "migrate-expense": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/expense",
+        "commands": ["npx prisma migrate dev"]
+      }
+    },
+
+    "generate-expense": {
+      "executor": "nx:run-commands",
+      "outputs": ["{projectRoot}/src/expense/generated"],
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/expense",
+        "commands": ["npx prisma generate"]
+      }
+    },
+
+    "seed-expense": {
+      "executor": "nx:run-commands",
+      "options": {
+        "envFile": ".env",
+        "cwd": "libs/database/prisma/expense",
+        "commands": ["npx prisma db seed"]
+      }
+    },
+
     "build": {
       "executor": "@nx/js:swc",
       "outputs": ["{options.outputPath}"],
