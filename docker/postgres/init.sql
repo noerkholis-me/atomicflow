@@ -1,0 +1,3 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE attendance_db;
+CREATE DATABASE expense_db;
