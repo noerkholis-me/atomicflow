@@ -18,13 +18,13 @@
       "@atomicflow/common": ["libs/common/src/index.ts"],
       "@atomicflow/database": ["libs/database/src/index.ts"],
       "@atomicflow/database/auth": [
-        "libs/database/src/auth/generated/prisma/index.d.ts"
+        "libs/database/src/auth/generated/prisma/client"
       ],
       "@atomicflow/database/expense": [
-        "libs/database/src/expense/generated/prisma/index.d.ts"
+        "libs/database/src/expense/generated/prisma/client"
       ],
       "@atomicflow/database/attendance": [
-        "libs/database/src/attendance/generated/prisma/index.d.ts"
+        "libs/database/src/attendance/generated/prisma/client"
       ]
     }
   },
