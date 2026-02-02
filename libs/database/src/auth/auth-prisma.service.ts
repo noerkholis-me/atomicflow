@@ -7,7 +7,7 @@ import {
 import { PrismaPg } from '@prisma/adapter-pg';
 import { env } from 'prisma/config';
 import { Pool } from 'pg';
-import { PrismaClient } from './generated/prisma/index';
+import { PrismaClient } from './generated/prisma/client';
 
 @Injectable()
 export class AuthPrismaService
